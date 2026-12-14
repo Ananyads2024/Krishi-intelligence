@@ -1,0 +1,41 @@
+crop,topic,query,top1_score,mean_top3,crop_hit,topic_hit,same_chunk,top1_has_crop,top2_has_crop,grade,top1_chunk_id
+tomato,seed,Which tomato seed variety or hybrid is recommended for sowing and what is the seed rate?,0.6654,0.6135,True,True,True,True,False,GOOD,horticulture_crop_guide_chunk_45
+tomato,fertilizer,What is the recommended fertilizer dose of nitrogen phosphorus and potash for tomato?,0.6178,0.6038,True,True,False,False,False,WEAK,horticulture_crop_guide_chunk_69
+tomato,storage,How should tomato be stored after harvest to prevent spoilage and what temperature and humidity are needed?,0.4874,0.4657,True,True,False,False,False,WEAK,master_crop_guide_chunk_151
+tomato,disease,How to control diseases and pests of tomato and which fungicide or spray is recommended?,0.6082,0.5968,True,True,True,True,True,GOOD,master_crop_guide_chunk_211
+onion,seed,Which onion seed variety or hybrid is recommended for sowing and what is the seed rate?,0.6215,0.5755,True,True,True,True,True,GOOD,horticulture_crop_guide_chunk_112
+onion,fertilizer,What is the recommended fertilizer dose of nitrogen phosphorus and potash for onion?,0.6219,0.5930,True,True,True,True,False,GOOD,horticulture_crop_guide_chunk_268
+onion,storage,How should onion be stored after harvest to prevent spoilage and what temperature and humidity are needed?,0.5223,0.4964,True,True,True,True,True,GOOD,horticulture_crop_guide_chunk_113
+onion,disease,How to control diseases and pests of onion and which fungicide or spray is recommended?,0.6060,0.5683,True,True,True,True,True,GOOD,horticulture_crop_guide_chunk_110
+potato,seed,Which potato seed variety or hybrid is recommended for sowing and what is the seed rate?,0.5943,0.5833,False,True,False,False,False,WRONG_CROP,master_crop_guide_chunk_52
+potato,fertilizer,What is the recommended fertilizer dose of nitrogen phosphorus and potash for potato?,0.6011,0.5970,True,True,True,False,True,GOOD,master_crop_guide_chunk_76
+potato,storage,How should potato be stored after harvest to prevent spoilage and what temperature and humidity are needed?,0.4908,0.4667,False,True,False,False,False,WRONG_CROP,master_crop_guide_chunk_151
+potato,disease,How to control diseases and pests of potato and which fungicide or spray is recommended?,0.5545,0.5422,False,True,False,False,False,WRONG_CROP,horticulture_crop_guide_chunk_68
+wheat,seed,Which wheat seed variety or hybrid is recommended for sowing and what is the seed rate?,0.6406,0.6103,False,True,False,False,False,WRONG_CROP,master_crop_guide_chunk_159
+wheat,fertilizer,What is the recommended fertilizer dose of nitrogen phosphorus and potash for wheat?,0.6536,0.6204,True,True,True,False,False,WEAK,master_crop_guide_chunk_76
+wheat,storage,How should wheat be stored after harvest to prevent spoilage and what temperature and humidity are needed?,0.5217,0.4994,False,True,False,False,False,WRONG_CROP,master_crop_guide_chunk_151
+wheat,disease,How to control diseases and pests of wheat and which fungicide or spray is recommended?,0.5545,0.5397,False,True,False,False,False,WRONG_CROP,horticulture_crop_guide_chunk_84
+rice,seed,Which rice seed variety or hybrid is recommended for sowing and what is the seed rate?,0.7203,0.6662,True,True,True,True,False,GOOD,master_crop_guide_chunk_52
+rice,fertilizer,What is the recommended fertilizer dose of nitrogen phosphorus and potash for rice?,0.6253,0.6203,False,True,False,False,False,WRONG_CROP,master_crop_guide_chunk_76
+rice,storage,How should rice be stored after harvest to prevent spoilage and what temperature and humidity are needed?,0.5684,0.5640,True,True,True,True,True,WEAK,master_crop_guide_chunk_29
+rice,disease,How to control diseases and pests of rice and which fungicide or spray is recommended?,0.6628,0.5920,True,True,True,True,True,GOOD,master_crop_guide_chunk_50
+maize,seed,Which maize seed variety or hybrid is recommended for sowing and what is the seed rate?,0.5914,0.5883,False,True,False,False,False,WRONG_CROP,master_crop_guide_chunk_159
+maize,fertilizer,What is the recommended fertilizer dose of nitrogen phosphorus and potash for maize?,0.6607,0.6455,True,True,True,True,True,GOOD,master_crop_guide_chunk_84
+maize,storage,How should maize be stored after harvest to prevent spoilage and what temperature and humidity are needed?,0.5349,0.5131,True,True,True,False,False,WEAK,master_crop_guide_chunk_151
+maize,disease,How to control diseases and pests of maize and which fungicide or spray is recommended?,0.5576,0.5453,False,True,False,False,False,WRONG_CROP,master_crop_guide_chunk_161
+chilli,seed,Which chilli seed variety or hybrid is recommended for sowing and what is the seed rate?,0.6642,0.6214,True,True,True,True,True,GOOD,horticulture_crop_guide_chunk_249
+chilli,fertilizer,What is the recommended fertilizer dose of nitrogen phosphorus and potash for chilli?,0.5845,0.5810,False,True,False,False,False,WRONG_CROP,horticulture_crop_guide_chunk_9
+chilli,storage,How should chilli be stored after harvest to prevent spoilage and what temperature and humidity are needed?,0.5169,0.4715,False,True,False,False,False,WRONG_CROP,master_crop_guide_chunk_151
+chilli,disease,How to control diseases and pests of chilli and which fungicide or spray is recommended?,0.5286,0.5215,False,True,False,False,False,WRONG_CROP,horticulture_crop_guide_chunk_68
+cotton,seed,Which cotton seed variety or hybrid is recommended for sowing and what is the seed rate?,0.6357,0.6050,True,True,True,False,True,GOOD,master_crop_guide_chunk_159
+cotton,fertilizer,What is the recommended fertilizer dose of nitrogen phosphorus and potash for cotton?,0.6055,0.6022,False,True,False,False,False,WRONG_CROP,master_crop_guide_chunk_76
+cotton,storage,How should cotton be stored after harvest to prevent spoilage and what temperature and humidity are needed?,0.5107,0.5097,True,True,False,False,False,WEAK,master_crop_guide_chunk_123
+cotton,disease,How to control diseases and pests of cotton and which fungicide or spray is recommended?,0.5509,0.5409,True,True,True,True,False,GOOD,master_crop_guide_chunk_214
+sugarcane,seed,Which sugarcane seed variety or hybrid is recommended for sowing and what is the seed rate?,0.6132,0.5845,True,True,True,True,False,GOOD,master_crop_guide_chunk_221
+sugarcane,fertilizer,What is the recommended fertilizer dose of nitrogen phosphorus and potash for sugarcane?,0.7010,0.6673,True,True,True,True,True,GOOD,master_crop_guide_chunk_230
+sugarcane,storage,How should sugarcane be stored after harvest to prevent spoilage and what temperature and humidity are needed?,0.5407,0.5372,True,False,False,True,True,WEAK,master_crop_guide_chunk_231
+sugarcane,disease,How to control diseases and pests of sugarcane and which fungicide or spray is recommended?,0.6639,0.5941,True,True,True,True,True,GOOD,master_crop_guide_chunk_237
+groundnut,seed,Which groundnut seed variety or hybrid is recommended for sowing and what is the seed rate?,0.5780,0.5771,True,True,True,True,False,GOOD,master_crop_guide_chunk_159
+groundnut,fertilizer,What is the recommended fertilizer dose of nitrogen phosphorus and potash for groundnut?,0.6020,0.5981,True,True,True,True,False,GOOD,master_crop_guide_chunk_144
+groundnut,storage,How should groundnut be stored after harvest to prevent spoilage and what temperature and humidity are needed?,0.5392,0.4992,False,True,False,False,False,WRONG_CROP,master_crop_guide_chunk_151
+groundnut,disease,How to control diseases and pests of groundnut and which fungicide or spray is recommended?,0.5463,0.5332,True,True,True,True,False,GOOD,master_crop_guide_chunk_150

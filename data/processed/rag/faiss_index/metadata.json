@@ -1,0 +1,14 @@
+{
+  "total_vectors": 631,
+  "embedding_dimension": 384,
+  "embedding_model": "all-MiniLM-L6-v2",
+  "similarity_metric": "cosine",
+  "chunk_size_words": 512,
+  "overlap_words": 64,
+  "source_documents": [
+    "horticulture_crop_guide.pdf",
+    "master_crop_guide.pdf"
+  ],
+  "total_source_documents": 2,
+  "created_at": "2026-11-05T18:54:11.065420"
+}

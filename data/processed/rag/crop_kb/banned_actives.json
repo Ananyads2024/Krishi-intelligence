@@ -1,0 +1,17 @@
+{
+  "banned_or_restricted_actives": [
+    "endosulfan",
+    "phosphamidon",
+    "phorate",
+    "monocrotophos",
+    "dichlorvos",
+    "dicofol",
+    "triazophos",
+    "trichlorfon",
+    "thiometon",
+    "methomyl",
+    "methyl parathion",
+    "methylparathion"
+  ],
+  "note": "Conservative blocklist. Cross-check against the current official CIB&RC / DPPQS list. Monocrotophos is banned on vegetables; some methomyl formulations are banned and methyl parathion is restricted."
+}

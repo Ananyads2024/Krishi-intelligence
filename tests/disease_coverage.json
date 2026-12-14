@@ -1,0 +1,730 @@
+[
+  {
+    "disease_class": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "refused": true,
+    "refusal_reason": "not_in_knowledge_base",
+    "cited_passages_count": 5,
+    "response": {
+      "answer": "The knowledge base does not contain sufficient verified information to answer this question.",
+      "language": "en",
+      "crop": "maize",
+      "topic": "disease",
+      "refused": true,
+      "refusal_reason": "not_in_knowledge_base",
+      "sources": [
+        {
+          "label": "P1",
+          "source": "master_crop_guide.pdf",
+          "pages": "116-117",
+          "score": 0.4447
+        },
+        {
+          "label": "P2",
+          "source": "master_crop_guide.pdf",
+          "pages": "125-126",
+          "score": 0.4307
+        },
+        {
+          "label": "P3",
+          "source": "master_crop_guide.pdf",
+          "pages": "126-127",
+          "score": 0.4173
+        },
+        {
+          "label": "P4",
+          "source": "master_crop_guide.pdf",
+          "pages": "119-120",
+          "score": 0.4129
+        },
+        {
+          "label": "P5",
+          "source": "master_crop_guide.pdf",
+          "pages": "124-125",
+          "score": 0.4011
+        }
+      ],
+      "blocked_lines_removed": 2,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer."
+    }
+  },
+  {
+    "disease_class": "Corn_(maize)___Common_rust_",
+    "refused": false,
+    "refusal_reason": null,
+    "cited_passages_count": 5,
+    "response": {
+      "answer": "To manage diseases in maize, including blights and rust, follow these recommendations:\n\n*   **Seed Treatment:** Treat seeds with Metalaxyl or Thiram @ 2 g/kg of seed for downy mildew and crazy top control [P1].\n*   **Chemical Control for Blights, Rust, and Downy Mildew:**\n    *   Spray azoxystrobin 18.2% w/w + cyproconazole 7.3% w/w SC @ 1 l/ha [P4].\n    *   Spray azoxystrobin 18.2% w/w + difenoconazole 11.4% w/w SC @ 0.1% [P4].\n*   **Other Disease Management:**\n    *   For specific leaf diseases, spray propiconazole 25% EC @ 0.1% on 35 and 50 days after sowing (DAS) [P4].\n    *   Spray kresoxim-methyl 44.3% SC @ 1 ml/l of water [P4].\n    *   For Post Flowering Stalk rot, apply *P. fluorescens* or *T. asperellum* @ 2.5 kg/ha with 50 kg FYM/sand in soil at 30 DAS [P4].\n    *   Always remove diseased cobs during harvest [P2, P4].",
+      "language": "en",
+      "crop": "maize",
+      "topic": "disease",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [
+        {
+          "label": "P1",
+          "source": "master_crop_guide.pdf",
+          "pages": "119-120",
+          "score": 0.5194
+        },
+        {
+          "label": "P2",
+          "source": "master_crop_guide.pdf",
+          "pages": "127-128",
+          "score": 0.4813
+        },
+        {
+          "label": "P3",
+          "source": "master_crop_guide.pdf",
+          "pages": "116-117",
+          "score": 0.4575
+        },
+        {
+          "label": "P4",
+          "source": "master_crop_guide.pdf",
+          "pages": "126-127",
+          "score": 0.4359
+        },
+        {
+          "label": "P5",
+          "source": "master_crop_guide.pdf",
+          "pages": "123-124",
+          "score": 0.4333
+        }
+      ],
+      "blocked_lines_removed": 1,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer."
+    }
+  },
+  {
+    "disease_class": "Corn_(maize)___Northern_Leaf_Blight",
+    "refused": false,
+    "refusal_reason": null,
+    "cited_passages_count": 5,
+    "response": {
+      "answer": "To manage Turcicum leaf blight (Northern leaf blight) in maize, follow these recommendations:\n\n*   **Seed Treatment:** Treat seeds with *Pseudomonas fluorescens* @ 10g/kg [P1, P4].\n*   **Foliar Spray:** Spray propiconazole 25% EC @ 0.1% on 35 and 50 days after sowing (DAS) [P1, P4].\n*   **Alternative Spray:** Spray mancozeb or zineb @ 2-4 g/l upon disease appearance and repeat at 10-day intervals if necessary [P1].\n*   **CIB Recommendation:** Spray kresoxim-methyl 44.3% SC @ 1 ml/l of water [P1, P4].\n*   **Combined Infections:** For combined control of leaf blights and downy mildew, you may spray azoxystrobin 18.2% w/w + cyproconazole 7.3% w/w SC @ 1l/ha or azoxystrobin 18.2% w/w + difenoconazole 11.4% w/w SC @ 0.1% [P4].",
+      "language": "en",
+      "crop": "maize",
+      "topic": "disease",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [
+        {
+          "label": "P1",
+          "source": "master_crop_guide.pdf",
+          "pages": "125-126",
+          "score": 0.5493
+        },
+        {
+          "label": "P2",
+          "source": "master_crop_guide.pdf",
+          "pages": "128-129",
+          "score": 0.4931
+        },
+        {
+          "label": "P3",
+          "source": "master_crop_guide.pdf",
+          "pages": "119-120",
+          "score": 0.484
+        },
+        {
+          "label": "P4",
+          "source": "master_crop_guide.pdf",
+          "pages": "126-127",
+          "score": 0.4715
+        },
+        {
+          "label": "P5",
+          "source": "master_crop_guide.pdf",
+          "pages": "127-128",
+          "score": 0.4691
+        }
+      ],
+      "blocked_lines_removed": 1,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer."
+    }
+  },
+  {
+    "disease_class": "Corn_(maize)___healthy",
+    "refused": false,
+    "refusal_reason": null,
+    "cited_passages_count": 0,
+    "response": {
+      "answer": "No disease detected for maize. The plant appears healthy; continue standard agronomic practices and regular monitoring.",
+      "language": "en",
+      "crop": "maize",
+      "topic": "disease",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [],
+      "blocked_lines_removed": 0,
+      "model_used": null,
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer."
+    }
+  },
+  {
+    "disease_class": "Potato___Early_blight",
+    "refused": false,
+    "refusal_reason": null,
+    "cited_passages_count": 4,
+    "response": {
+      "answer": "To manage early blight in potato, follow these recommendations:\n\n*   Spray hexaconazole 2% SC @ 0.06% [P2].\n*   Alternatively, spray mancozeb @ 2 g/l [P2].\n*   Alternatively, spray chlorothalonil @ 2 g/l [P2].\n*   Apply these treatments at 45, 60, and 75 days after planting [P2].",
+      "language": "en",
+      "crop": "potato",
+      "topic": "disease",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [
+        {
+          "label": "P1",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "148-149",
+          "score": 0.5497
+        },
+        {
+          "label": "P2",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "150-151",
+          "score": 0.5398
+        },
+        {
+          "label": "P3",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "149-150",
+          "score": 0.5353
+        },
+        {
+          "label": "P4",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "148-149",
+          "score": 0.4674
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer."
+    }
+  },
+  {
+    "disease_class": "Potato___Late_blight",
+    "refused": false,
+    "refusal_reason": null,
+    "cited_passages_count": 4,
+    "response": {
+      "answer": "To manage late blight in potato, follow these recommendations:\n\n*   Carefully select seed tubers [P3].\n*   Remove ground creepers that act as a source of infection [P3].\n*   Grow late blight resistant varieties such as Kufri Jyothi, Kufri Malar, and Kufri Thangam [P1, P3].\n*   Spray mancozeb @ 2 g/l or chlorothalonil @ 2 g/l on 45, 60, and 75 days after planting [P1, P3].",
+      "language": "en",
+      "crop": "potato",
+      "topic": "disease",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [
+        {
+          "label": "P1",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "150-151",
+          "score": 0.5278
+        },
+        {
+          "label": "P2",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "148-149",
+          "score": 0.5267
+        },
+        {
+          "label": "P3",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "149-150",
+          "score": 0.5171
+        },
+        {
+          "label": "P4",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "148-149",
+          "score": 0.442
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer."
+    }
+  },
+  {
+    "disease_class": "Potato___healthy",
+    "refused": false,
+    "refusal_reason": null,
+    "cited_passages_count": 0,
+    "response": {
+      "answer": "No disease detected for potato. The plant appears healthy; continue standard agronomic practices and regular monitoring.",
+      "language": "en",
+      "crop": "potato",
+      "topic": "disease",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [],
+      "blocked_lines_removed": 0,
+      "model_used": null,
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer."
+    }
+  },
+  {
+    "disease_class": "Tomato___Bacterial_spot",
+    "refused": true,
+    "refusal_reason": "not_in_knowledge_base",
+    "cited_passages_count": 5,
+    "response": {
+      "answer": "The knowledge base does not contain sufficient verified information to answer this question.",
+      "language": "en",
+      "crop": "tomato",
+      "topic": "disease",
+      "refused": true,
+      "refusal_reason": "not_in_knowledge_base",
+      "sources": [
+        {
+          "label": "P1",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71",
+          "score": 0.4735
+        },
+        {
+          "label": "P2",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "74-75",
+          "score": 0.4387
+        },
+        {
+          "label": "P3",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71-72",
+          "score": 0.4182
+        },
+        {
+          "label": "P4",
+          "source": "tnau_tomato_storage.pdf",
+          "pages": "all",
+          "score": 0.3922
+        },
+        {
+          "label": "P5",
+          "source": "tnau_tomato_storage.pdf",
+          "pages": "all",
+          "score": 0.3655
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer."
+    }
+  },
+  {
+    "disease_class": "Tomato___Early_blight",
+    "refused": true,
+    "refusal_reason": "not_in_knowledge_base",
+    "cited_passages_count": 5,
+    "response": {
+      "answer": "The knowledge base does not contain sufficient verified information to answer this question.",
+      "language": "en",
+      "crop": "tomato",
+      "topic": "disease",
+      "refused": true,
+      "refusal_reason": "not_in_knowledge_base",
+      "sources": [
+        {
+          "label": "P1",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "74-75",
+          "score": 0.5113
+        },
+        {
+          "label": "P2",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "76",
+          "score": 0.4392
+        },
+        {
+          "label": "P3",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71",
+          "score": 0.4167
+        },
+        {
+          "label": "P4",
+          "source": "tnau_tomato_storage.pdf",
+          "pages": "all",
+          "score": 0.3985
+        },
+        {
+          "label": "P5",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71-72",
+          "score": 0.3893
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer."
+    }
+  },
+  {
+    "disease_class": "Tomato___Late_blight",
+    "refused": true,
+    "refusal_reason": "not_in_knowledge_base",
+    "cited_passages_count": 5,
+    "response": {
+      "answer": "The knowledge base does not contain sufficient verified information to answer this question.",
+      "language": "en",
+      "crop": "tomato",
+      "topic": "disease",
+      "refused": true,
+      "refusal_reason": "not_in_knowledge_base",
+      "sources": [
+        {
+          "label": "P1",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "74-75",
+          "score": 0.4793
+        },
+        {
+          "label": "P2",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "76",
+          "score": 0.4142
+        },
+        {
+          "label": "P3",
+          "source": "tnau_tomato_storage.pdf",
+          "pages": "all",
+          "score": 0.3867
+        },
+        {
+          "label": "P4",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71",
+          "score": 0.3838
+        },
+        {
+          "label": "P5",
+          "source": "tnau_tomato_storage.pdf",
+          "pages": "all",
+          "score": 0.3656
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer."
+    }
+  },
+  {
+    "disease_class": "Tomato___Leaf_Mold",
+    "refused": true,
+    "refusal_reason": "not_in_knowledge_base",
+    "cited_passages_count": 5,
+    "response": {
+      "answer": "The knowledge base does not contain sufficient verified information to answer this question.",
+      "language": "en",
+      "crop": "tomato",
+      "topic": "disease",
+      "refused": true,
+      "refusal_reason": "not_in_knowledge_base",
+      "sources": [
+        {
+          "label": "P1",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "74-75",
+          "score": 0.4948
+        },
+        {
+          "label": "P2",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71",
+          "score": 0.4483
+        },
+        {
+          "label": "P3",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "75-76",
+          "score": 0.4172
+        },
+        {
+          "label": "P4",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71-72",
+          "score": 0.3955
+        },
+        {
+          "label": "P5",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "76",
+          "score": 0.3921
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer."
+    }
+  },
+  {
+    "disease_class": "Tomato___Septoria_leaf_spot",
+    "refused": false,
+    "refusal_reason": null,
+    "cited_passages_count": 5,
+    "response": {
+      "answer": "To manage leaf spot in tomato, follow these recommendations:\n\n*   Spray zineb or mancozeb at a dose of 2 g/l [P5].",
+      "language": "en",
+      "crop": "tomato",
+      "topic": "disease",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [
+        {
+          "label": "P1",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "74-75",
+          "score": 0.4414
+        },
+        {
+          "label": "P2",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "76",
+          "score": 0.3633
+        },
+        {
+          "label": "P3",
+          "source": "tnau_tomato_storage.pdf",
+          "pages": "all",
+          "score": 0.3506
+        },
+        {
+          "label": "P4",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71",
+          "score": 0.3434
+        },
+        {
+          "label": "P5",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "75-76",
+          "score": 0.3297
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer."
+    }
+  },
+  {
+    "disease_class": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "refused": false,
+    "refusal_reason": null,
+    "cited_passages_count": 5,
+    "response": {
+      "answer": "To manage Two-spotted spider mite in tomato, spray any one of the following:\n* Fenazaquin 10 EC: 2.5 ml/lit [P1]\n* Spiromesifen 22.9 SC: 1.25 ml/lit [P1]\n\nManagement recommendations for other tomato diseases and blights:\n* **Damping off:** Treat seeds with *Trichoderma asperellum* (4 g/kg) or *Pseudomonas fluorescens* (10 g/kg). Soil apply *P. fluorescens* (2.5 kg/ha with 50 kg FYM). Drench with copper oxychloride (2.5 g/l @ 4 l/sq.m). Treat seeds with metalaxyl-M 31.8% ES (2 ml/kg) [P2].\n* **Leaf spot:** Spray zineb or mancozeb (2 g/l) [P2].\n* **Early blight:** Spray hexaconazole 5% SC (1 ml/l) or propiconazole 25% EC (1 ml/l) at 30 and 50 days after planting [P2].\n* **Fusarial wilt:** Use soil solarization and *P. fluorescens* treatments [P2].\n* **Leaf curl:** Install yellow sticky traps and remove weed host *Abutilon indicum* [P2].",
+      "language": "en",
+      "crop": "tomato",
+      "topic": "disease",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [
+        {
+          "label": "P1",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "74-75",
+          "score": 0.4993
+        },
+        {
+          "label": "P2",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "75-76",
+          "score": 0.3228
+        },
+        {
+          "label": "P3",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "76",
+          "score": 0.3023
+        },
+        {
+          "label": "P4",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71",
+          "score": 0.2739
+        },
+        {
+          "label": "P5",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71-72",
+          "score": 0.253
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer."
+    }
+  },
+  {
+    "disease_class": "Tomato___Target_Spot",
+    "refused": true,
+    "refusal_reason": "not_in_knowledge_base",
+    "cited_passages_count": 5,
+    "response": {
+      "answer": "The knowledge base does not contain sufficient verified information to answer this question.",
+      "language": "en",
+      "crop": "tomato",
+      "topic": "disease",
+      "refused": true,
+      "refusal_reason": "not_in_knowledge_base",
+      "sources": [
+        {
+          "label": "P1",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "74-75",
+          "score": 0.4485
+        },
+        {
+          "label": "P2",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "76",
+          "score": 0.3654
+        },
+        {
+          "label": "P3",
+          "source": "tnau_tomato_storage.pdf",
+          "pages": "all",
+          "score": 0.3634
+        },
+        {
+          "label": "P4",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71-72",
+          "score": 0.36
+        },
+        {
+          "label": "P5",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71",
+          "score": 0.3552
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer."
+    }
+  },
+  {
+    "disease_class": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "refused": false,
+    "refusal_reason": null,
+    "cited_passages_count": 5,
+    "response": {
+      "answer": "To manage Tomato Leaf Curl, follow these recommendations:\n\n*   Install yellow sticky traps at 12/ha to attract adults [P4].\n*   Remove the alternate weed host *Abutilon indicum* [P4].\n*   Apply or spray any of the following insecticides:\n    *   Carbofuran 3 CG @ 40 kg/ha [P4]\n    *   Dimethoate 30 EC @ 1 ml/l [P4]\n    *   Malathion 50 EC @ 1.5 ml/l [P4]\n    *   Methyl demeton 25 EC @ 1.0 ml/l [P4]\n    *   Thiamethoxam 25 WG @ 4 ml/10 l [P4]\n    *   Cyantraniliprole 10.26 OD @ 1.8 ml/l [P4]\n    *   Imidacloprid 17.8 SL @ 3 ml/10 l [P1, P4]\n\nFor other tomato diseases:\n*   **Damping off:** Treat seeds with *Trichoderma asperellum* (4 g/kg) or *Pseudomonas fluorescens* (10 g/kg) or metalaxyl-M 31.8% ES (2 ml/kg). Drench soil with copper oxychloride (2.5 g/l) [P4].\n*   **Leaf spot:** Spray zineb or mancozeb @ 2 g/l [P4].\n*   **Early blight:** Spray hexaconazole 5% SC or propiconazole 25% EC @ 1 ml/l at 30 and 50 days after planting [P4].",
+      "language": "en",
+      "crop": "tomato",
+      "topic": "disease",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [
+        {
+          "label": "P1",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "76",
+          "score": 0.4663
+        },
+        {
+          "label": "P2",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "74-75",
+          "score": 0.4421
+        },
+        {
+          "label": "P3",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71-72",
+          "score": 0.3799
+        },
+        {
+          "label": "P4",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "75-76",
+          "score": 0.3674
+        },
+        {
+          "label": "P5",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71",
+          "score": 0.3387
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer."
+    }
+  },
+  {
+    "disease_class": "Tomato___Tomato_mosaic_virus",
+    "refused": false,
+    "refusal_reason": null,
+    "cited_passages_count": 5,
+    "response": {
+      "answer": "To manage diseases and blights in tomato, follow these recommendations:\n\n*   **Damping off (nursery):** Treat seeds with *Trichoderma asperellum* (4 g/kg) or *Pseudomonas fluorescens* (10 g/kg) 24 hours before sowing. Apply *P. fluorescens* to soil (2.5 kg/ha with 50 kg FYM). Drench with copper oxychloride (2.5 g/l) at 4 l/sq.m. Alternatively, treat seeds with metalaxyl-M 31.8% ES (2 ml/kg) [P5].\n*   **Early blight:** Spray hexaconazole 5% SC (1 ml/l) or propiconazole 25% EC (1 ml/l) at 30 and 50 days after planting [P5].\n*   **Leaf spot:** Spray zineb or mancozeb (2 g/l) [P5].\n*   **Fusarial wilt and root knot nematode:** Use soil solarization, seed treatment, and soil application with *P. fluorescens* [P5].\n*   **Nematode disease complex:** Treat seeds with *Trichoderma viride* (4 g/kg) or *Purpureocillium lilacinum* (10 g/kg) [P5].\n\nThe provided passages do not contain management recommendations for Tomato mosaic virus [P1, P2, P3, P4, P5].",
+      "language": "en",
+      "crop": "tomato",
+      "topic": "disease",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [
+        {
+          "label": "P1",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "76",
+          "score": 0.457
+        },
+        {
+          "label": "P2",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "74-75",
+          "score": 0.4423
+        },
+        {
+          "label": "P3",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71",
+          "score": 0.3991
+        },
+        {
+          "label": "P4",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71-72",
+          "score": 0.3733
+        },
+        {
+          "label": "P5",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "75-76",
+          "score": 0.3455
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer."
+    }
+  },
+  {
+    "disease_class": "Tomato___healthy",
+    "refused": false,
+    "refusal_reason": null,
+    "cited_passages_count": 0,
+    "response": {
+      "answer": "No disease detected for tomato. The plant appears healthy; continue standard agronomic practices and regular monitoring.",
+      "language": "en",
+      "crop": "tomato",
+      "topic": "disease",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [],
+      "blocked_lines_removed": 0,
+      "model_used": null,
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer."
+    }
+  }
+]

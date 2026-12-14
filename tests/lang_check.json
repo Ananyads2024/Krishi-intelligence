@@ -1,0 +1,450 @@
+{
+  "en": {
+    "answer": "The recommended fertilizer doses for tomato are:\n\n**Varieties:**\n*   Basal dose: FYM 25 t/ha, NPK 75:100:50 kg/ha, Borax 10 kg/ha, Zinc sulphate 50 kg/ha [P4].\n*   Top dressing: 75 kg N/ha on 30th day of planting [P4].\n\n**Hybrids:**\n*   Basal dose: FYM 25 t/ha, NPK 50:250:100 kg/ha, Borax 10 kg/ha, Zinc sulphate 50 kg/ha, Copper sulphate 3.75 kg/ha [P4].\n*   Top dressing: N and K each 150 kg/ha in 3 equal splits at 30, 45, and 60 days after planting [P4].\n*   Fertigation schedule: 200:250:250 kg/ha [P4].\n\n**Additional:**\n*   Foliar spray: 0.3% Boric acid at flowering and 10 days later [P4].\n*   Bloom flower – N: 2 ml/litre at 30, 55, and 75 days after planting [P1].\n*   Nursery: NPK 19:19:19 @ 0.5% (5g/l) at 18 days after sowing [P5].",
+    "language": "en",
+    "crop": "tomato",
+    "topic": "fertilizer",
+    "refused": false,
+    "refusal_reason": null,
+    "sources": [
+      {
+        "label": "P1",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "76",
+        "score": 0.0317
+      },
+      {
+        "label": "P2",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "71",
+        "score": 0.0315
+      },
+      {
+        "label": "P3",
+        "source": "tnau_tomato_storage.pdf",
+        "pages": "all",
+        "score": 0.0315
+      },
+      {
+        "label": "P4",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "72-73",
+        "score": 0.0311
+      },
+      {
+        "label": "P5",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "71-72",
+        "score": 0.031
+      },
+      {
+        "label": "P6",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "74-75",
+        "score": 0.0306
+      },
+      {
+        "label": "P7",
+        "source": "tnau_tomato_storage.pdf",
+        "pages": "all",
+        "score": 0.0301
+      },
+      {
+        "label": "P8",
+        "source": "tnau_tomato_storage.pdf",
+        "pages": "all",
+        "score": 0.0299
+      }
+    ],
+    "blocked_lines_removed": 0,
+    "model_used": "models/gemini-3.1-flash-lite",
+    "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+    "cached": false,
+    "specific_guidance": null,
+    "removed_lines": []
+  },
+  "hi": {
+    "answer": "टमाटर के लिए अनुशंसित उर्वरक खुराक इस प्रकार है:\n\n**किस्में (Varieties):**\n*   आधार खुराक (Basal dose): FYM 25 t/ha, NPK 75:100:50 kg/ha, Borax 10 kg/ha, Zinc sulphate 50 kg/ha [P4]।\n*   टॉप ड्रेसिंग (Top dressing): 75 kg N/ha (रोपाई के 30वें दिन) [P4]।\n\n**संकर किस्में (Hybrids):**\n*   आधार खुराक (Basal dose): FYM 25 t/ha, NPK 50:250:100 kg/ha, Borax 10 kg/ha, Zinc sulphate 50 kg/ha, Copper sulphate 3.75 kg/ha [P4]।\n*   टॉप ड्रेसिंग (Top dressing): N और K प्रत्येक 150 kg/ha (रोपाई के 30, 45 और 60 दिन बाद, 3 समान भागों में) [P4]।\n\n**ड्रिप सिंचाई के लिए (Fertigation for hybrids):**\n*   अनुशंसित खुराक: 200:250:250 kg/ha [P4]।\n\n**अन्य:**\n*   फूल आने पर 0.3% Boric acid का छिड़काव [P4]।\n*   नर्सरी में NPK 19:19:19 @ 0.5% (5g/l) का उपयोग [P5]।",
+    "language": "hi",
+    "crop": "tomato",
+    "topic": "fertilizer",
+    "refused": false,
+    "refusal_reason": null,
+    "sources": [
+      {
+        "label": "P1",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "76",
+        "score": 0.0317
+      },
+      {
+        "label": "P2",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "71",
+        "score": 0.0315
+      },
+      {
+        "label": "P3",
+        "source": "tnau_tomato_storage.pdf",
+        "pages": "all",
+        "score": 0.0315
+      },
+      {
+        "label": "P4",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "72-73",
+        "score": 0.0311
+      },
+      {
+        "label": "P5",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "71-72",
+        "score": 0.031
+      },
+      {
+        "label": "P6",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "74-75",
+        "score": 0.0306
+      },
+      {
+        "label": "P7",
+        "source": "tnau_tomato_storage.pdf",
+        "pages": "all",
+        "score": 0.0301
+      },
+      {
+        "label": "P8",
+        "source": "tnau_tomato_storage.pdf",
+        "pages": "all",
+        "score": 0.0299
+      }
+    ],
+    "blocked_lines_removed": 0,
+    "model_used": "models/gemini-3.1-flash-lite",
+    "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+    "cached": false,
+    "specific_guidance": null,
+    "removed_lines": []
+  },
+  "mr": {
+    "answer": "टोमॅटोसाठी शिफारस केलेली खत मात्रा खालीलप्रमाणे आहे:\n\n**व्हरायटी (Varieties):**\n*   बेसल डोस: FYM 25 t/ha, NPK 75:100:50 kg/ha, Borax 10 kg/ha, Zinc sulphate 50 kg/ha [P4].\n*   टॉप ड्रेसिंग: 75 kg N/ha (लागवडीनंतर ३० व्या दिवशी) [P4].\n\n**हायब्रिड (Hybrids):**\n*   बेसल डोस: FYM 25 t/ha, NPK 50:250:100 kg/ha, Borax 10 kg/ha, Zinc sulphate 50 kg/ha, Copper sulphate 3.75 kg/ha [P4].\n*   टॉप ड्रेसिंग: N आणि K प्रत्येकी 150 kg/ha (लागवडीनंतर ३०, ४५ आणि ६० व्या दिवशी तीन समान हप्त्यांत) [P4].\n*   फर्टिगेशन (Fertigation): 200:250:250 kg/ha [P4].\n\n**इतर:**\n*   लागवडीनंतर ३०, ५५ आणि ७५ व्या दिवशी Bloom flower – N @ 2 ml/litre फवारल्यास उत्पन्न वाढते [P1].\n*   फुलोऱ्याच्या वेळी आणि १० दिवसांनंतर 0.3% Boric acid ची फवारणी करावी [P4].",
+    "language": "mr",
+    "crop": "tomato",
+    "topic": "fertilizer",
+    "refused": false,
+    "refusal_reason": null,
+    "sources": [
+      {
+        "label": "P1",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "76",
+        "score": 0.0317
+      },
+      {
+        "label": "P2",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "71",
+        "score": 0.0315
+      },
+      {
+        "label": "P3",
+        "source": "tnau_tomato_storage.pdf",
+        "pages": "all",
+        "score": 0.0315
+      },
+      {
+        "label": "P4",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "72-73",
+        "score": 0.0311
+      },
+      {
+        "label": "P5",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "71-72",
+        "score": 0.031
+      },
+      {
+        "label": "P6",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "74-75",
+        "score": 0.0306
+      },
+      {
+        "label": "P7",
+        "source": "tnau_tomato_storage.pdf",
+        "pages": "all",
+        "score": 0.0301
+      },
+      {
+        "label": "P8",
+        "source": "tnau_tomato_storage.pdf",
+        "pages": "all",
+        "score": 0.0299
+      }
+    ],
+    "blocked_lines_removed": 0,
+    "model_used": "models/gemini-3.1-flash-lite",
+    "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+    "cached": false,
+    "specific_guidance": null,
+    "removed_lines": []
+  },
+  "ta": {
+    "answer": "தக்காளி பயிருக்கு பரிந்துரைக்கப்படும் உர அளவு பின்வருமாறு:\n\n**வகைகள் (Varieties):**\n*   அடிப்படை உரம் (Basal dose): FYM 25 t/ha, NPK 75:100:50 kg/ha, Borax 10 kg/ha, Zinc sulphate 50 kg/ha [P4].\n*   மேல் உரம் (Top dressing): 75 kg N/ha (நடவு செய்த 30-வது நாளில்) [P4].\n\n**வீரிய ரகங்கள் (Hybrids):**\n*   அடிப்படை உரம் (Basal dose): FYM 25 t/ha, NPK 50:250:100 kg/ha, Borax 10 kg/ha, Zinc sulphate 50 kg/ha, Copper sulphate 3.75 kg/ha [P4].\n*   மேல் உரம் (Top dressing): N மற்றும் K தலா 150 kg/ha (நடவு செய்த 30, 45 மற்றும் 60-வது நாட்களில் மூன்று சம பாகங்களாக) [P4].\n*   நீர்ப்பாசன உரம் (Fertigation): 200:250:250 kg/ha [P4].\n\nமேலும், நடவு செய்த 30, 55 மற்றும் 75-வது நாட்களில் Bloom flower – N @ 2 ml/litre தெளிப்பது மகசூலை அதிகரிக்கும் [P1].",
+    "language": "ta",
+    "crop": "tomato",
+    "topic": "fertilizer",
+    "refused": false,
+    "refusal_reason": null,
+    "sources": [
+      {
+        "label": "P1",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "76",
+        "score": 0.0317
+      },
+      {
+        "label": "P2",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "71",
+        "score": 0.0315
+      },
+      {
+        "label": "P3",
+        "source": "tnau_tomato_storage.pdf",
+        "pages": "all",
+        "score": 0.0315
+      },
+      {
+        "label": "P4",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "72-73",
+        "score": 0.0311
+      },
+      {
+        "label": "P5",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "71-72",
+        "score": 0.031
+      },
+      {
+        "label": "P6",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "74-75",
+        "score": 0.0306
+      },
+      {
+        "label": "P7",
+        "source": "tnau_tomato_storage.pdf",
+        "pages": "all",
+        "score": 0.0301
+      },
+      {
+        "label": "P8",
+        "source": "tnau_tomato_storage.pdf",
+        "pages": "all",
+        "score": 0.0299
+      }
+    ],
+    "blocked_lines_removed": 0,
+    "model_used": "models/gemini-3.1-flash-lite",
+    "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+    "cached": false,
+    "specific_guidance": null,
+    "removed_lines": []
+  },
+  "te": {
+    "answer": "టమోటా పంటకు సిఫార్సు చేయబడిన ఎరువుల మోతాదులు:\n\n**రకాలు (Varieties):**\n*   ఆధార ఎరువు (Basal dose): FYM 25 t/ha, NPK 75:100:50 kg/ha, Borax 10 kg/ha, Zinc sulphate 50 kg/ha [P4].\n*   పైరు పైన వేసే ఎరువు (Top dressing): 30వ రోజున 75 kg N/ha [P4].\n\n**హైబ్రిడ్లు (Hybrids):**\n*   ఆధార ఎరువు (Basal dose): FYM 25 t/ha, NPK 50:250:100 kg/ha, Borax 10 kg/ha, Zinc sulphate 50 kg/ha, Copper sulphate 3.75 kg/ha [P4].\n*   పైరు పైన వేసే ఎరువు (Top dressing): 30, 45 మరియు 60 రోజులలో N మరియు K ఒక్కొక్కటి 150 kg/ha చొప్పున మూడు సమాన భాగాలుగా వేయాలి [P4].\n*   ఫెర్టిగేషన్ (Fertigation): 200:250:250 kg/ha [P4].\n\n**ఇతరాలు:**\n*   పూత సమయంలో 0.3% Boric acid పిచికారీ చేయాలి [P4].\n*   Bloom flower – N @ 2 ml/litre ను 30, 55, 75 రోజులలో పిచికారీ చేయాలి [P1].",
+    "language": "te",
+    "crop": "tomato",
+    "topic": "fertilizer",
+    "refused": false,
+    "refusal_reason": null,
+    "sources": [
+      {
+        "label": "P1",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "76",
+        "score": 0.0317
+      },
+      {
+        "label": "P2",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "71",
+        "score": 0.0315
+      },
+      {
+        "label": "P3",
+        "source": "tnau_tomato_storage.pdf",
+        "pages": "all",
+        "score": 0.0315
+      },
+      {
+        "label": "P4",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "72-73",
+        "score": 0.0311
+      },
+      {
+        "label": "P5",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "71-72",
+        "score": 0.031
+      },
+      {
+        "label": "P6",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "74-75",
+        "score": 0.0306
+      },
+      {
+        "label": "P7",
+        "source": "tnau_tomato_storage.pdf",
+        "pages": "all",
+        "score": 0.0301
+      },
+      {
+        "label": "P8",
+        "source": "tnau_tomato_storage.pdf",
+        "pages": "all",
+        "score": 0.0299
+      }
+    ],
+    "blocked_lines_removed": 0,
+    "model_used": "models/gemini-3.1-flash-lite",
+    "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+    "cached": false,
+    "specific_guidance": null,
+    "removed_lines": []
+  },
+  "kn": {
+    "answer": "ಟೊಮೆಟೊ ಬೆಳೆಗಾಗಿ ಶಿಫಾರಸು ಮಾಡಲಾದ ರಸಗೊಬ್ಬರದ ಪ್ರಮಾಣಗಳು ಈ ಕೆಳಗಿನಂತಿವೆ:\n\n**ತಳಿಗಳಿಗೆ (Varieties):**\n*   ಅಡಿಪಾಯದ ಪ್ರಮಾಣ (Basal dose): FYM 25 t/ha, NPK 75:100:50 kg/ha, Borax 10 kg/ha, Zinc sulphate 50 kg/ha [P4].\n*   ಮೇಲುಗೊಬ್ಬರ (Top dressing): 30ನೇ ದಿನದಂದು 75 kg N/ha [P4].\n\n**ಹೈಬ್ರಿಡ್‌ಗಳಿಗೆ (Hybrids):**\n*   ಅಡಿಪಾಯದ ಪ್ರಮಾಣ (Basal dose): FYM 25 t/ha, NPK 50:250:100 kg/ha, Borax 10 kg/ha, Zinc sulphate 50 kg/ha, Copper sulphate 3.75 kg/ha [P4].\n*   ಮೇಲುಗೊಬ್ಬರ (Top dressing): 30, 45 ಮತ್ತು 60ನೇ ದಿನಗಳಲ್ಲಿ N ಮತ್ತು K ತಲಾ 150 kg/ha (3 ಸಮಾನ ಭಾಗಗಳಲ್ಲಿ) [P4].\n*   ಫರ್ಟಿಗೇಶನ್ (Fertigation): 200:250:250 kg/ha [P4].\n\n**ಇತರೆ:**\n*   ನರ್ಸರಿಯಲ್ಲಿ NPK 19:19:19 @ 0.5% (5g/l) ಅನ್ನು ಬಿತ್ತನೆಯ 18 ದಿನಗಳ ನಂತರ ಬಳಸಬೇಕು [P5].",
+    "language": "kn",
+    "crop": "tomato",
+    "topic": "fertilizer",
+    "refused": false,
+    "refusal_reason": null,
+    "sources": [
+      {
+        "label": "P1",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "76",
+        "score": 0.0317
+      },
+      {
+        "label": "P2",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "71",
+        "score": 0.0315
+      },
+      {
+        "label": "P3",
+        "source": "tnau_tomato_storage.pdf",
+        "pages": "all",
+        "score": 0.0315
+      },
+      {
+        "label": "P4",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "72-73",
+        "score": 0.0311
+      },
+      {
+        "label": "P5",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "71-72",
+        "score": 0.031
+      },
+      {
+        "label": "P6",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "74-75",
+        "score": 0.0306
+      },
+      {
+        "label": "P7",
+        "source": "tnau_tomato_storage.pdf",
+        "pages": "all",
+        "score": 0.0301
+      },
+      {
+        "label": "P8",
+        "source": "tnau_tomato_storage.pdf",
+        "pages": "all",
+        "score": 0.0299
+      }
+    ],
+    "blocked_lines_removed": 0,
+    "model_used": "models/gemini-3.1-flash-lite",
+    "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+    "cached": false,
+    "specific_guidance": null,
+    "removed_lines": []
+  },
+  "bn": {
+    "answer": "টমেটোর জন্য সার প্রয়োগের সুপারিশ নিচে দেওয়া হলো:\n\n**জাতের (Varieties) জন্য:**\n*   বেসাল ডোজ: FYM 25 t/ha, NPK 75:100:50 kg/ha, Borax 10 kg/ha এবং Zinc sulphate 50 kg/ha [P4]।\n*   টপ ড্রেসিং: রোপণের ৩০তম দিনে 75 kg N/ha [P4]।\n\n**হাইব্রিডের (Hybrids) জন্য:**\n*   বেসাল ডোজ: FYM 25 t/ha, NPK 50:250:100 kg/ha, Borax 10 kg/ha, Zinc sulphate 50 kg/ha এবং Copper sulphate 3.75 kg/ha [P4]।\n*   টপ ড্রেসিং: রোপণের ৩০, ৪৫ এবং ৬০তম দিনে N এবং K প্রতিটি 150 kg/ha সমান তিন ভাগে ভাগ করে প্রয়োগ করতে হবে [P4]।\n\n**ফার্টিগেশন (Fertigation) হাইব্রিডের জন্য:**\n*   সুপারিশকৃত ডোজ: 200:250:250 kg/ha [P4]।\n\nএছাড়াও, রোপণের সময় Azospirillum এবং Phosphobacteria প্রতিটি 2 kg/ha হারে 50 kg FYM-এর সাথে মিশিয়ে প্রয়োগ করতে হবে [P5]।",
+    "language": "bn",
+    "crop": "tomato",
+    "topic": "fertilizer",
+    "refused": false,
+    "refusal_reason": null,
+    "sources": [
+      {
+        "label": "P1",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "76",
+        "score": 0.0317
+      },
+      {
+        "label": "P2",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "71",
+        "score": 0.0315
+      },
+      {
+        "label": "P3",
+        "source": "tnau_tomato_storage.pdf",
+        "pages": "all",
+        "score": 0.0315
+      },
+      {
+        "label": "P4",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "72-73",
+        "score": 0.0311
+      },
+      {
+        "label": "P5",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "71-72",
+        "score": 0.031
+      },
+      {
+        "label": "P6",
+        "source": "horticulture_crop_guide.pdf",
+        "pages": "74-75",
+        "score": 0.0306
+      },
+      {
+        "label": "P7",
+        "source": "tnau_tomato_storage.pdf",
+        "pages": "all",
+        "score": 0.0301
+      },
+      {
+        "label": "P8",
+        "source": "tnau_tomato_storage.pdf",
+        "pages": "all",
+        "score": 0.0299
+      }
+    ],
+    "blocked_lines_removed": 0,
+    "model_used": "models/gemini-3.1-flash-lite",
+    "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+    "cached": false,
+    "specific_guidance": null,
+    "removed_lines": []
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "tomato": {
+    "source": "horticulture_crop_guide.pdf",
+    "start_page": 71,
+    "end_page": 76
+  },
+  "chilli": {
+    "source": "horticulture_crop_guide.pdf",
+    "start_page": 87,
+    "end_page": 92
+  },
+  "potato": {
+    "source": "horticulture_crop_guide.pdf",
+    "start_page": 148,
+    "end_page": 151
+  },
+  "onion": {
+    "source": "horticulture_crop_guide.pdf",
+    "start_page": 163,
+    "end_page": 168
+  },
+  "wheat": {
+    "source": "master_crop_guide.pdf",
+    "start_page": 134,
+    "end_page": 136
+  },
+  "maize": {
+    "source": "master_crop_guide.pdf",
+    "start_page": 115,
+    "end_page": 133
+  },
+  "groundnut": {
+    "source": "master_crop_guide.pdf",
+    "start_page": 192,
+    "end_page": 208
+  },
+  "cotton": {
+    "source": "master_crop_guide.pdf",
+    "start_page": 264,
+    "end_page": 295
+  },
+  "rice": {
+    "source": "master_crop_guide.pdf",
+    "start_page": 13,
+    "end_page": 76
+  }
+}

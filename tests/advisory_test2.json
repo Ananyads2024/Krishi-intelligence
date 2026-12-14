@@ -1,0 +1,355 @@
+[
+  {
+    "id": "T13",
+    "desc": "rice: 'How to control brown plant hopper in rice?'",
+    "status_code": 200,
+    "payload": {
+      "crop": "rice",
+      "question": "How to control brown plant hopper in rice?",
+      "language": "en"
+    },
+    "response": {
+      "answer": "To control brown planthopper in rice, monitor the population levels:\n\n*   Threshold: 1 hopper/tiller in the absence of predatory spiders, or 2 hoppers/tiller when spiders are present at 1/hill [P6].\n\nThe provided passages do not list specific chemical insecticides for the control of brown planthopper. Please refer to the Crop Protection Chapter as directed in the text [P1, P3].",
+      "language": "en",
+      "crop": "rice",
+      "topic": "general",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [
+        {
+          "label": "P1",
+          "source": "master_crop_guide.pdf",
+          "pages": "44-45",
+          "score": 0.0292
+        },
+        {
+          "label": "P2",
+          "source": "master_crop_guide.pdf",
+          "pages": "53-55",
+          "score": 0.0289
+        },
+        {
+          "label": "P3",
+          "source": "master_crop_guide.pdf",
+          "pages": "39",
+          "score": 0.0286
+        },
+        {
+          "label": "P4",
+          "source": "master_crop_guide.pdf",
+          "pages": "54-55",
+          "score": 0.028
+        },
+        {
+          "label": "P5",
+          "source": "master_crop_guide.pdf",
+          "pages": "37-38",
+          "score": 0.0279
+        },
+        {
+          "label": "P6",
+          "source": "master_crop_guide.pdf",
+          "pages": "64-65",
+          "score": 0.0278
+        },
+        {
+          "label": "P7",
+          "source": "master_crop_guide.pdf",
+          "pages": "37-38",
+          "score": 0.0276
+        },
+        {
+          "label": "P8",
+          "source": "master_crop_guide.pdf",
+          "pages": "42",
+          "score": 0.0274
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+      "cached": true
+    }
+  },
+  {
+    "id": "T14",
+    "desc": "rice: 'How to manage blast disease in rice?'",
+    "status_code": 200,
+    "payload": {
+      "crop": "rice",
+      "question": "How to manage blast disease in rice?",
+      "language": "en"
+    },
+    "response": {
+      "answer": "To manage Blast disease (*Pyricularia grisea*) in rice, follow these recommendations:\n\n**Cultural methods:**\n* Remove collateral weed hosts from bunds and channels [P4].\n* Use only disease-free seedlings [P4].\n* Avoid excess nitrogen [P4].\n* Apply nitrogen in three split doses (50% basal, 25% at tillering, 25% at panicle initiation) [P4].\n* Use resistant varieties (CO 47, CO 52, TNAU rice hybrid CO 4) or moderately resistant varieties (CO 50, CO 51) in endemic areas [P4].\n\n**Chemical method:**\n* Spray carbendazim 50WP @ 500 g/ha, tricyclozole 75 WP @ 500 g/ha, metominostrobin 20 SC @ 500 ml/ha, or Azoxystrobin 25 SC @ 500 ml/ha [P4].\n* Additional options: isoprothiolane 40% EC @ 750 ml/ha, kasugamycin 3% S.L @ 1000-1500 ml/ha, kasugamycin 5% + copper oxychloride 45% WP @ 700g/ha, picoxystrobin 22.52% SC @ 600 ml/ha, tebuconazole 25% WG @ 750g/ha, mancozeb 75% WP @ 1.5-2.0 kg/ha, or aureofungin 46.15% SP @ 1% [P4].\n\n**Biological control:**\n* Treat seeds with *Pseudomonas fluorescens* liquid formulation @ 10 ml/kg [P4].\n* Root dip seedlings and apply to soil/foliage using *P. fluorescens* liquid formulation [P4].",
+      "language": "en",
+      "crop": "rice",
+      "topic": "disease",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [
+        {
+          "label": "P1",
+          "source": "master_crop_guide.pdf",
+          "pages": "39",
+          "score": 0.0306
+        },
+        {
+          "label": "P2",
+          "source": "master_crop_guide.pdf",
+          "pages": "51-52",
+          "score": 0.03
+        },
+        {
+          "label": "P3",
+          "source": "master_crop_guide.pdf",
+          "pages": "48-49",
+          "score": 0.0299
+        },
+        {
+          "label": "P4",
+          "source": "master_crop_guide.pdf",
+          "pages": "69-70",
+          "score": 0.0294
+        },
+        {
+          "label": "P5",
+          "source": "master_crop_guide.pdf",
+          "pages": "44-45",
+          "score": 0.0293
+        },
+        {
+          "label": "P6",
+          "source": "master_crop_guide.pdf",
+          "pages": "46-47",
+          "score": 0.028
+        },
+        {
+          "label": "P7",
+          "source": "master_crop_guide.pdf",
+          "pages": "42",
+          "score": 0.0278
+        },
+        {
+          "label": "P8",
+          "source": "master_crop_guide.pdf",
+          "pages": "28-29",
+          "score": 0.0272
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+      "cached": true
+    }
+  },
+  {
+    "id": "T15",
+    "desc": "disease_class='Tomato___Early_blight'",
+    "status_code": 200,
+    "payload": {
+      "disease_class": "Tomato___Early_blight",
+      "language": "en"
+    },
+    "response": {
+      "answer": "The guide has no specific guidance for Early blight in tomato. Management practices for other diseases are as follows:\n\n*   **Damping off (nursery):** Treat seeds with *Trichoderma asperellum* @ 4 g/kg or *Pseudomonas fluorescens* @ 10 g/kg of seeds 24 hours before sowing. Apply *P. fluorescens* to soil @ 2.5 kg/ha with 50 kg of FYM. Drench with copper oxychloride @ 2.5 g/l @ 4 l/sq.m. Treat seeds with metalaxyl-M 31.8% ES @ 2ml/kg of seeds [P1].\n*   **Leaf spot:** Spray zineb or mancozeb @ 2 g/l [P1].\n*   **Fusarial wilt and root knot nematode:** Perform soil solarization before nursery bed preparation. Use *P. fluorescens* for seed treatment (@ 10 g/kg), nursery application (@ 20 g/m2), seedling dip (@ 5g/l), and soil application (@ 2.5 kg/ha) [P1].\n*   **Leaf curl:** Install yellow sticky traps @ 12/ha and remove the weed host *Abutilon indicum* [P1].",
+      "language": "en",
+      "crop": "tomato",
+      "topic": "disease",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [
+        {
+          "label": "P1",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "75-76",
+          "score": 0.0323
+        },
+        {
+          "label": "P2",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "74-75",
+          "score": 0.0323
+        },
+        {
+          "label": "P3",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "76",
+          "score": 0.0323
+        },
+        {
+          "label": "P4",
+          "source": "tnau_tomato_storage.pdf",
+          "pages": "all",
+          "score": 0.0308
+        },
+        {
+          "label": "P5",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71",
+          "score": 0.0301
+        },
+        {
+          "label": "P6",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "72-73",
+          "score": 0.0301
+        },
+        {
+          "label": "P7",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71-72",
+          "score": 0.0299
+        },
+        {
+          "label": "P8",
+          "source": "tnau_tomato_storage.pdf",
+          "pages": "all",
+          "score": 0.0295
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+      "cached": false
+    }
+  },
+  {
+    "id": "T16",
+    "desc": "chilli: 'What yield can I expect from chilli?'",
+    "status_code": 200,
+    "payload": {
+      "crop": "chilli",
+      "question": "What yield can I expect from chilli?",
+      "language": "en"
+    },
+    "response": {
+      "answer": "You can expect the following yields for chilli:\n\n*   **Varieties:** 2 - 3 t/ha of dry pods or 10 - 15 t/ha of green chillies [P1], [P6].\n*   **Hybrids:** 25 t/ha of green chillies [P1], [P6].",
+      "language": "en",
+      "crop": "chilli",
+      "topic": "general",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [
+        {
+          "label": "P1",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "92",
+          "score": 0.0323
+        },
+        {
+          "label": "P2",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "87",
+          "score": 0.032
+        },
+        {
+          "label": "P3",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "89-90",
+          "score": 0.032
+        },
+        {
+          "label": "P4",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "88-89",
+          "score": 0.031
+        },
+        {
+          "label": "P5",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "87-88",
+          "score": 0.0308
+        },
+        {
+          "label": "P6",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "90-92",
+          "score": 0.0308
+        },
+        {
+          "label": "P7",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "89-91",
+          "score": 0.0301
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+      "cached": true
+    }
+  },
+  {
+    "id": "T17",
+    "desc": "tomato: 'How should ripe tomatoes be stored and at what temperature?'",
+    "status_code": 200,
+    "payload": {
+      "crop": "tomato",
+      "question": "How should ripe tomatoes be stored and at what temperature?",
+      "language": "en"
+    },
+    "response": {
+      "answer": "To store fully ripe tomatoes:\n\n*   Store them at a temperature of 7 °C [P1, P2].\n*   Maintain a relative humidity of 90% [P1, P2].\n*   Under these conditions, they can be stored for about a week [P1, P2].\n*   Avoid temperatures below 7 °C, as the fruits will show symptoms of cold injury [P1, P2].\n*   Atmospheric storage conditions with 5% carbon dioxide and 2.5% oxygen are best [P1, P2].",
+      "language": "en",
+      "crop": "tomato",
+      "topic": "storage",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [
+        {
+          "label": "P1",
+          "source": "tnau_tomato_storage.pdf",
+          "pages": "all",
+          "score": 0.0325
+        },
+        {
+          "label": "P2",
+          "source": "tnau_tomato_storage.pdf",
+          "pages": "all",
+          "score": 0.0325
+        },
+        {
+          "label": "P3",
+          "source": "tnau_tomato_storage.pdf",
+          "pages": "all",
+          "score": 0.0317
+        },
+        {
+          "label": "P4",
+          "source": "tnau_tomato_storage.pdf",
+          "pages": "all",
+          "score": 0.031
+        },
+        {
+          "label": "P5",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "73-74",
+          "score": 0.0301
+        },
+        {
+          "label": "P6",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71",
+          "score": 0.0301
+        },
+        {
+          "label": "P7",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71-72",
+          "score": 0.0301
+        },
+        {
+          "label": "P8",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "72-73",
+          "score": 0.0292
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+      "cached": true
+    }
+  }
+]

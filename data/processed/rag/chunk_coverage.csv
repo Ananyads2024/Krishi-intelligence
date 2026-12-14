@@ -1,0 +1,11 @@
+crop,seed,fertilizer,storage,disease
+tomato,1,1,0,1
+onion,3,0,0,2
+potato,1,0,0,1
+wheat,1,1,0,0
+rice,31,25,6,12
+maize,9,10,1,6
+chilli,10,2,0,6
+cotton,16,7,1,7
+sugarcane,4,6,1,4
+groundnut,6,6,1,3

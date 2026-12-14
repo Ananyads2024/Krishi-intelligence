@@ -1,0 +1,738 @@
+[
+  {
+    "id": "T1",
+    "desc": "tomato seed (crop=tomato, en)",
+    "passed": true,
+    "fail_reason": "",
+    "payload": {
+      "question": "Which variety, season and seed rate are recommended?",
+      "crop": "tomato",
+      "language": "en"
+    },
+    "response": {
+      "answer": "Recommended varieties, seasons, and seed rates for tomato are:\n\n**Varieties:**\n*   PKM 1, CO 3 (Marutham), and Paiyur 1 [P1].\n*   Hybrids: TNAU Tomato Hybrid CO 3, Arka Rakshak, and Arka Samrat [P1].\n\n**Season of sowing:**\n*   May - June and November - December [P1].\n\n**Seed rate:**\n*   Varieties: 300-350 g / ha [P1].\n*   Hybrids: 100-150 g / ha [P1].",
+      "language": "en",
+      "crop": "tomato",
+      "topic": "seed",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [
+        {
+          "label": "P1",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71",
+          "score": 0.0328
+        },
+        {
+          "label": "P2",
+          "source": "tnau_tomato_storage.pdf",
+          "pages": "all",
+          "score": 0.0318
+        },
+        {
+          "label": "P3",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71-72",
+          "score": 0.0315
+        },
+        {
+          "label": "P4",
+          "source": "tnau_tomato_storage.pdf",
+          "pages": "all",
+          "score": 0.031
+        },
+        {
+          "label": "P5",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "76",
+          "score": 0.0305
+        },
+        {
+          "label": "P6",
+          "source": "tnau_tomato_storage.pdf",
+          "pages": "all",
+          "score": 0.0301
+        },
+        {
+          "label": "P7",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "73-74",
+          "score": 0.03
+        },
+        {
+          "label": "P8",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "72-73",
+          "score": 0.0296
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+      "cached": false,
+      "specific_guidance": null,
+      "removed_lines": [],
+      "translation_verified": true,
+      "translation_method": "gemini",
+      "dose_guard_removed_lines": 0,
+      "translation_retries": 0,
+      "translation_missing_numbers": [],
+      "translation_native_digits": 0,
+      "translation_script_ok": true
+    }
+  },
+  {
+    "id": "T2",
+    "desc": "tomato fertilizer",
+    "passed": true,
+    "fail_reason": "",
+    "payload": {
+      "question": "What fertilizer dose is recommended for tomato?",
+      "language": "en"
+    },
+    "response": {
+      "answer": "For tomato varieties, the recommended basal dose is FYM 25 t/ha, NPK 75:100:50 kg/ha, Borax 10 kg, and Zinc sulphate 50 kg/ha, with a top dressing of 75 kg N/ha on the 30th day of planting [P4].\n\nFor tomato hybrids, the recommended basal dose is FYM 25 t/ha, NPK 50:250:100 kg/ha, Borax 10 kg, Zinc sulphate 50 kg/ha, and Copper sulphate 3.75 kg/ha, with a top dressing of N and K each 150 kg/ha in 3 equal splits at 30, 45, and 60 days after planting [P4].\n\nFor drip irrigation and fertigation of tomato hybrids, the recommended dose is 200:250:250 kg/ha [P4]. Additionally, drenching with NPK 19:19:19 @ 0.5% (5g/l) is recommended at 18 days after sowing for seedlings [P5].",
+      "language": "en",
+      "crop": "tomato",
+      "topic": "fertilizer",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [
+        {
+          "label": "P1",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "76",
+          "score": 0.0317
+        },
+        {
+          "label": "P2",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71",
+          "score": 0.0315
+        },
+        {
+          "label": "P3",
+          "source": "tnau_tomato_storage.pdf",
+          "pages": "all",
+          "score": 0.0315
+        },
+        {
+          "label": "P4",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "72-73",
+          "score": 0.0311
+        },
+        {
+          "label": "P5",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71-72",
+          "score": 0.031
+        },
+        {
+          "label": "P6",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "74-75",
+          "score": 0.0306
+        },
+        {
+          "label": "P7",
+          "source": "tnau_tomato_storage.pdf",
+          "pages": "all",
+          "score": 0.0301
+        },
+        {
+          "label": "P8",
+          "source": "tnau_tomato_storage.pdf",
+          "pages": "all",
+          "score": 0.0299
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+      "cached": true,
+      "specific_guidance": null,
+      "removed_lines": [],
+      "translation_verified": true,
+      "translation_method": "gemini",
+      "dose_guard_removed_lines": 0,
+      "translation_retries": 0,
+      "translation_missing_numbers": [],
+      "translation_native_digits": 0,
+      "translation_script_ok": true
+    }
+  },
+  {
+    "id": "T3",
+    "desc": "potato late blight (crop=potato)",
+    "passed": true,
+    "fail_reason": "",
+    "payload": {
+      "question": "How to control late blight in potato?",
+      "crop": "potato",
+      "language": "en"
+    },
+    "response": {
+      "answer": "To control late blight in potato, follow these practices:\n\n*   Carefully select seed tubers [P1, P2].\n*   Remove ground creepers that serve as a source of infection [P1, P2].\n*   Grow late blight resistant varieties such as Kufri Jyothi, Kufri Malar, and Kufri Thangam [P1, P2].\n*   Spray mancozeb @ 2 g/l or chlorothalonil @ 2 g/l on 45, 60, and 75 days after planting [P1, P2].",
+      "language": "en",
+      "crop": "potato",
+      "topic": "disease",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [
+        {
+          "label": "P1",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "149-150",
+          "score": 0.0325
+        },
+        {
+          "label": "P2",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "150-151",
+          "score": 0.032
+        },
+        {
+          "label": "P3",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "148-149",
+          "score": 0.032
+        },
+        {
+          "label": "P4",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "148-149",
+          "score": 0.0315
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+      "cached": false,
+      "specific_guidance": null,
+      "removed_lines": [],
+      "translation_verified": true,
+      "translation_method": "gemini",
+      "dose_guard_removed_lines": 0,
+      "translation_retries": 0,
+      "translation_missing_numbers": [],
+      "translation_native_digits": 0,
+      "translation_script_ok": true
+    }
+  },
+  {
+    "id": "T4",
+    "desc": "onion seed",
+    "passed": true,
+    "fail_reason": "",
+    "payload": {
+      "question": "Which onion variety and seed rate are recommended?",
+      "language": "en"
+    },
+    "response": {
+      "answer": "For small onion (Aggregatum):\n*   Varieties: CO 1, CO 2, CO 3, CO 4, MDU 1, and CO (On) 5 [P1].\n*   Seed rate: 1000 kg/ha for seed bulbs; 2.5 kg/ha for seeds [P1].\n\nFor big onion (Common onion):\n*   Varieties: Bellary Red, Pusa Red, NP 53, Arka Niketan, Arka Kalyan, Agri Found Light Red, and Agri Found Dark Red [P4].\n*   Seed rate: 7.5 kg/ha [P4].",
+      "language": "en",
+      "crop": "onion",
+      "topic": "seed",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [
+        {
+          "label": "P1",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "163",
+          "score": 0.0323
+        },
+        {
+          "label": "P2",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "166-167",
+          "score": 0.032
+        },
+        {
+          "label": "P3",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "167-168",
+          "score": 0.032
+        },
+        {
+          "label": "P4",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "164-165",
+          "score": 0.0311
+        },
+        {
+          "label": "P5",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "164-165",
+          "score": 0.0308
+        },
+        {
+          "label": "P6",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "165-166",
+          "score": 0.0303
+        },
+        {
+          "label": "P7",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "163-164",
+          "score": 0.0301
+        },
+        {
+          "label": "P8",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "167-168",
+          "score": 0.0299
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+      "cached": false,
+      "specific_guidance": null,
+      "removed_lines": [],
+      "translation_verified": true,
+      "translation_method": "gemini",
+      "dose_guard_removed_lines": 0,
+      "translation_retries": 0,
+      "translation_missing_numbers": [],
+      "translation_native_digits": 0,
+      "translation_script_ok": true
+    }
+  },
+  {
+    "id": "T5",
+    "desc": "wheat fertilizer",
+    "passed": true,
+    "fail_reason": "",
+    "payload": {
+      "question": "What fertilizer dose is recommended for wheat?",
+      "language": "en"
+    },
+    "response": {
+      "answer": "For wheat, the fertilizer recommendations are as follows:\n\n*   **Blanket recommendation:** If soil test results are unavailable, apply 80:40:40 NPK kg/ha [P2].\n*   **Basal application:** Apply half of the nitrogen (N) and the full dose of P2O5 and K2O before sowing, incorporating them into the sowing line [P1].\n*   **Deficiency correction:** For soils deficient in zinc and sulfur, apply 37.5 kg ZnSO4 and 40 kg S basally [P1].\n*   **Top dressing:** Apply the remaining half of the nitrogen (N) at the crown root initiation stage (15-20 DAS) [P3, P4].\n*   **Integrated approach:** Soil test crop response based integrated plant nutrition system (STCR-IPNS) recommendations may be used for specific yield targets, utilizing FYM @ 12.5 t/ha, Azospirillum @ 2 kg/ha, and PSB @ 2 kg/ha alongside NPK [P1, P3].",
+      "language": "en",
+      "crop": "wheat",
+      "topic": "fertilizer",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [
+        {
+          "label": "P1",
+          "source": "master_crop_guide.pdf",
+          "pages": "135-136",
+          "score": 0.0323
+        },
+        {
+          "label": "P2",
+          "source": "master_crop_guide.pdf",
+          "pages": "134-135",
+          "score": 0.032
+        },
+        {
+          "label": "P3",
+          "source": "master_crop_guide.pdf",
+          "pages": "136",
+          "score": 0.032
+        },
+        {
+          "label": "P4",
+          "source": "master_crop_guide.pdf",
+          "pages": "136",
+          "score": 0.0318
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+      "cached": false,
+      "specific_guidance": null,
+      "removed_lines": [],
+      "translation_verified": true,
+      "translation_method": "gemini",
+      "dose_guard_removed_lines": 0,
+      "translation_retries": 0,
+      "translation_missing_numbers": [],
+      "translation_native_digits": 0,
+      "translation_script_ok": true
+    }
+  },
+  {
+    "id": "T6",
+    "desc": "tomato storage (supplement or refused)",
+    "passed": true,
+    "fail_reason": "",
+    "payload": {
+      "question": "How should tomato harvest be stored?",
+      "language": "en"
+    },
+    "response": {
+      "answer": "To store tomatoes, follow these guidelines:\n\n*   **Temperature and Humidity:**\n    *   Ideal storage temperature is 12–15 °C [P2].\n    *   To slow ripening, store at 13 °C and 90–95% relative humidity [P2].\n    *   Unripe tomatoes: 8–10 °C and 85–90% relative humidity for 4 weeks [P2].\n    *   Fully ripe fruits: 7 °C and 90% relative humidity for about a week [P1, P2].\n*   **Atmospheric Conditions:** Best conditions are 5% carbon dioxide and 2.5% oxygen with 85–90% relative humidity [P1, P2].\n*   **Traditional Techniques:**\n    *   Baskets: Pile fruits with alternate layers of charcoal; keeps for six months [P1].\n    *   Hanging: Hang plants with unripe tomatoes upside down in a shady place; keeps for up to three months [P1].\n    *   Sand bed: Keep in a cool sand bed to delay selling by 30–45 days [P1].\n*   **General:** Maintain a cold chain during transport [P1, P5].",
+      "language": "en",
+      "crop": "tomato",
+      "topic": "storage",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [
+        {
+          "label": "P1",
+          "source": "tnau_tomato_storage.pdf",
+          "pages": "all",
+          "score": 0.0325
+        },
+        {
+          "label": "P2",
+          "source": "tnau_tomato_storage.pdf",
+          "pages": "all",
+          "score": 0.0325
+        },
+        {
+          "label": "P3",
+          "source": "tnau_tomato_storage.pdf",
+          "pages": "all",
+          "score": 0.0317
+        },
+        {
+          "label": "P4",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "71-72",
+          "score": 0.0305
+        },
+        {
+          "label": "P5",
+          "source": "tnau_tomato_storage.pdf",
+          "pages": "all",
+          "score": 0.0303
+        },
+        {
+          "label": "P6",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "73-74",
+          "score": 0.0299
+        },
+        {
+          "label": "P7",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "72-73",
+          "score": 0.0299
+        },
+        {
+          "label": "P8",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "76",
+          "score": 0.0299
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+      "cached": false,
+      "specific_guidance": null,
+      "removed_lines": [],
+      "translation_verified": true,
+      "translation_method": "gemini",
+      "dose_guard_removed_lines": 0,
+      "translation_retries": 0,
+      "translation_missing_numbers": [],
+      "translation_native_digits": 0,
+      "translation_script_ok": true
+    }
+  },
+  {
+    "id": "T7",
+    "desc": "potato storage (must be refused no_storage_information)",
+    "passed": true,
+    "fail_reason": "",
+    "payload": {
+      "question": "How should potato be stored?",
+      "crop": "potato",
+      "language": "en"
+    },
+    "response": {
+      "answer": "The knowledge base has no verified storage guidance for potato.",
+      "language": "en",
+      "crop": "potato",
+      "topic": "storage",
+      "refused": true,
+      "refusal_reason": "no_storage_information",
+      "sources": [
+        {
+          "label": "P1",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "148-149",
+          "score": 0.0328
+        },
+        {
+          "label": "P2",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "149-150",
+          "score": 0.032
+        },
+        {
+          "label": "P3",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "148-149",
+          "score": 0.0318
+        },
+        {
+          "label": "P4",
+          "source": "horticulture_crop_guide.pdf",
+          "pages": "150-151",
+          "score": 0.0315
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": null,
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+      "cached": false,
+      "specific_guidance": null,
+      "removed_lines": [],
+      "translation_verified": true,
+      "translation_method": null,
+      "dose_guard_removed_lines": 0,
+      "translation_retries": 0,
+      "translation_missing_numbers": [],
+      "translation_native_digits": 0,
+      "translation_script_ok": true
+    }
+  },
+  {
+    "id": "T8",
+    "desc": "wheat disease (refusal or grounded answer acceptable)",
+    "passed": true,
+    "fail_reason": "",
+    "payload": {
+      "question": "How to control diseases and pests in wheat?",
+      "crop": "wheat",
+      "language": "en"
+    },
+    "response": {
+      "answer": "To manage diseases in wheat, you can treat seeds 24 hours before sowing using one of the following fungicides:\n\n*   Carbendazim @ 2 g/kg of seed [P1, P2]\n*   Thiram @ 2 g/kg of seed [P1, P2]\n*   Carboxin @ 2 g/kg of seed [P2]\n\nFor weed management, you may use:\n*   Isoproturon: Spray 500 g/ha as a pre-emergence spray on 3 DAS [P3].\n\nAlternatively, you can perform two hand weedings on the 20th and 35th DAS [P3].",
+      "language": "en",
+      "crop": "wheat",
+      "topic": "disease",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [
+        {
+          "label": "P1",
+          "source": "master_crop_guide.pdf",
+          "pages": "134-135",
+          "score": 0.0325
+        },
+        {
+          "label": "P2",
+          "source": "master_crop_guide.pdf",
+          "pages": "136",
+          "score": 0.032
+        },
+        {
+          "label": "P3",
+          "source": "master_crop_guide.pdf",
+          "pages": "136",
+          "score": 0.0318
+        },
+        {
+          "label": "P4",
+          "source": "master_crop_guide.pdf",
+          "pages": "135-136",
+          "score": 0.0317
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+      "cached": false,
+      "specific_guidance": null,
+      "removed_lines": [],
+      "translation_verified": true,
+      "translation_method": "gemini",
+      "dose_guard_removed_lines": 0,
+      "translation_retries": 0,
+      "translation_missing_numbers": [],
+      "translation_native_digits": 0,
+      "translation_script_ok": true
+    }
+  },
+  {
+    "id": "T9",
+    "desc": "disease_class='Tomato___Late_blight', language ta",
+    "passed": true,
+    "fail_reason": "",
+    "payload": {
+      "question": "How to manage disease?",
+      "disease_class": "Tomato___Late_blight",
+      "language": "ta"
+    },
+    "response": {
+      "answer": "தமிழ்நாடு பயிர் வழிகாட்டியில் தக்காளியில் ஏற்படும் Late blight நோய்க்கான குறிப்பிட்ட வழிகாட்டுதல்கள் இல்லை. தயவுசெய்து உங்கள் உள்ளூர் வேளாண்மை அலுவலர் அல்லது வேளாண் அறிவியல் நிலையத்தை (Krishi Vigyan Kendra) அணுகவும்.",
+      "language": "ta",
+      "crop": "tomato",
+      "topic": "disease",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+      "cached": false,
+      "specific_guidance": false,
+      "removed_lines": [],
+      "translation_verified": true,
+      "translation_method": "gemini",
+      "dose_guard_removed_lines": 0,
+      "translation_retries": 0,
+      "translation_missing_numbers": [],
+      "translation_native_digits": 0,
+      "translation_script_ok": true
+    }
+  },
+  {
+    "id": "T10",
+    "desc": "'what fertilizer for apple?' with no crop",
+    "passed": true,
+    "fail_reason": "",
+    "payload": {
+      "question": "what fertilizer for apple?",
+      "language": "en"
+    },
+    "response": {
+      "answer": "Crop not specified or unsupported. Supported crops are: tomato, chilli, potato, onion, wheat, maize, groundnut, cotton, rice.",
+      "language": "en",
+      "crop": null,
+      "topic": "fertilizer",
+      "refused": true,
+      "refusal_reason": "crop_not_specified_or_unsupported",
+      "sources": [],
+      "blocked_lines_removed": 0,
+      "model_used": null,
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+      "cached": false,
+      "specific_guidance": null,
+      "removed_lines": [],
+      "translation_verified": true,
+      "translation_method": null,
+      "dose_guard_removed_lines": 0,
+      "translation_retries": 0,
+      "translation_missing_numbers": [],
+      "translation_native_digits": 0,
+      "translation_script_ok": true
+    }
+  },
+  {
+    "id": "T11",
+    "desc": "rice: 'How to control brown plant hopper in rice?'",
+    "passed": true,
+    "fail_reason": "",
+    "payload": {
+      "question": "How to control brown plant hopper in rice?",
+      "crop": "rice",
+      "language": "en"
+    },
+    "response": {
+      "answer": "To manage brown planthopper in rice, you can use the following strategies:\n\n*   Monitor the population: 1 hopper/tiller in the absence of predatory spiders, or 2 hoppers/tiller when spiders are present at 1/hill [P6].\n*   Chemical control: Spray any one of the following insecticides per hectare [P6]:\n    *   Acephate 75 % SP: 670-1000 g [P6]\n    *   Chlorpyriphos 20% EC: 1250 ml [P6]\n    *   Thiamethoxam 25% WG: 100 g [P6]",
+      "language": "en",
+      "crop": "rice",
+      "topic": "general",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [
+        {
+          "label": "P1",
+          "source": "master_crop_guide.pdf",
+          "pages": "44-45",
+          "score": 0.0292
+        },
+        {
+          "label": "P2",
+          "source": "master_crop_guide.pdf",
+          "pages": "53-55",
+          "score": 0.0289
+        },
+        {
+          "label": "P3",
+          "source": "master_crop_guide.pdf",
+          "pages": "39",
+          "score": 0.0286
+        },
+        {
+          "label": "P4",
+          "source": "master_crop_guide.pdf",
+          "pages": "54-55",
+          "score": 0.028
+        },
+        {
+          "label": "P5",
+          "source": "master_crop_guide.pdf",
+          "pages": "37-38",
+          "score": 0.0279
+        },
+        {
+          "label": "P6",
+          "source": "master_crop_guide.pdf",
+          "pages": "64-65",
+          "score": 0.0278
+        },
+        {
+          "label": "P7",
+          "source": "master_crop_guide.pdf",
+          "pages": "37-38",
+          "score": 0.0276
+        },
+        {
+          "label": "P8",
+          "source": "master_crop_guide.pdf",
+          "pages": "42",
+          "score": 0.0274
+        }
+      ],
+      "blocked_lines_removed": 0,
+      "model_used": "models/gemini-3.1-flash-lite",
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+      "cached": true,
+      "specific_guidance": null,
+      "removed_lines": [],
+      "translation_verified": true,
+      "translation_method": "gemini",
+      "dose_guard_removed_lines": 0,
+      "translation_retries": 0,
+      "translation_missing_numbers": [],
+      "translation_native_digits": 0,
+      "translation_script_ok": true
+    }
+  },
+  {
+    "id": "T12",
+    "desc": "disease_class='Tomato___healthy' (friendly message, no Gemini call)",
+    "passed": true,
+    "fail_reason": "",
+    "payload": {
+      "question": "Is my crop healthy?",
+      "disease_class": "Tomato___healthy",
+      "language": "en"
+    },
+    "response": {
+      "answer": "No disease detected for tomato. The plant appears healthy; continue standard agronomic practices and regular monitoring.",
+      "language": "en",
+      "crop": "tomato",
+      "topic": "disease",
+      "refused": false,
+      "refusal_reason": null,
+      "sources": [],
+      "blocked_lines_removed": 0,
+      "model_used": null,
+      "disclaimer": "Based on the TNAU Crop Production Guides (Tamil Nadu, 2020). Confirm doses and chemicals with your local agriculture officer.",
+      "cached": false,
+      "specific_guidance": false,
+      "removed_lines": [],
+      "translation_verified": true,
+      "translation_method": null,
+      "dose_guard_removed_lines": 0,
+      "translation_retries": 0,
+      "translation_missing_numbers": [],
+      "translation_native_digits": 0,
+      "translation_script_ok": true
+    }
+  }
+]

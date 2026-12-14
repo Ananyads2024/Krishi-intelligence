@@ -1,0 +1,910 @@
+======================================================================
+FILE: horticulture_crop_guide.pdf
+======================================================================
+
+A. NUMBER OF PAGES: 442
+
+B. CONTENTS PAGES (FIRST 15 PAGES, LINES ENDING IN 1-3 DIGITS):
+  Page  1: Chepauk, Chennai - 600 005
+  Page  1: Coimbatore - 641 003
+  Page  9: brd;id – 600 002
+  Page 11: Chennai  - 600 009
+  Page 13: Coimbatore 641 003
+
+C. NUMBERED CROP HEADINGS (NUMBERED NAME WITH LATIN NAME IN BRACKETS):
+  Page  15: 1. Mango (Mangifera indica L.); Anacardiaceae
+  Page  21: 2.  Banana (Musa sp); Musaceae
+  Page  31: 4.  Sweet Orange (Citrus sinensis (L) Osbeck) ; Rutaceae
+  Page  32: 5.  Mandarin Orange (Citrus reticulata Blanco); Rutaceae
+  Page  34: 6.  Grapes (Vitis vinifera L.); Vitaceae
+  Page  42: 7.  Guava (Psidium guajava L.); Myrtaceae
+  Page  44: 8.  Pineapple (Ananas sativus); Bromeliaceae
+  Page  45: 9.  Sapota (Manilkhara achras); Sapotaceae
+  Page  47: 10.  Papaya (Carica papaya L.); Caricaceae
+  Page  50: 11.  Pomegranate (Punica granatum L.); Punicaceae
+  Page  53: 12.  Jack (Artocarpus heterophyllus); Moraceae
+  Page  54: 13.  Ber (Zizyphus mauritiana Lam);  Rhamnaceae
+  Page  55: 14.  Amla/ Aonla (Phyllanthus emblica); Euphorbiaceae
+  Page  57: 1.  Apple (Malus domestica Borkh.); Rosaceae
+  Page  59: 2.  Pear (Pyrus communis L.); Rosaceae
+  Page  60: 3.  Plum (Prunus salicina L); Rosaceae
+  Page  61: 4.  Peach (Prunus persica L.); Rosaceae
+  Page  71: 1.  Tomato (Solanum lycopersicum L.); Solanaceae
+  Page  77: 2.  Brinjal (Solanum melongena L.) ; Solanaceae
+  Page  83: 3.  Bhendi (Abelmoschus esculentus (L) Moench) ; Malvaceae
+  Page  87: 4.  Chilli (Capsicum annuum L.); Solanaceae
+  Page  92: 5.  Capsicum (Sweet pepper / Bell pepper): Capsicum annuum;
+  Page  95: 6.  Paprika (Capsicum annuum L.); Solanaceae
+  Page  96: 7.  Pumpkin (Cucurbita moschata Duch Poir.); Cucurbitaceae
+  Page  98: 8.  Snake gourd (Trichosanthes cucumerina. L.); Cucurbitaceae
+  Page 100: 9.  Ribbed gourd (Luffa acutangula Roxb.);   Cucurbitaceae
+  Page 103: 10.  Bottle gourd (Lagenaria siceraria (Mol) Standl.); Cucurbitaceae
+  Page 106: 11.  Bitter gourd (Momordica charantia L.); Cucurbitaceae
+  Page 109: 12.   Ash gourd (Benincasa hispida Cogn.); Cucurbitaceae
+  Page 112: 13.  Cucumber (Cucumis sativus L.); Cucurbitaceae
+  Page 114: 14.  Gherkin (Cucumis sativus var. anguria);  Cucurbitaceae
+  Page 115: 15. Watermelon (Citrullus lanatus (Thumb) Matsum and Nakai.);
+  Page 117: 16.  Muskmelon (Cucumis melo L.);  Cucurbitaceae
+  Page 119: 17.  Tinda (Citrullus vulgaris var. fistulosus Schrad); Cucurbitaceae
+  Page 120: 18.  Chow chow (Sechium edule); Cucurbitaceae
+  Page 121: 19.  Cluster bean (Cyamopsis tetragonoloba L); Fabaceae
+  Page 122: 20.  Vegetable Cowpea (Vigna unguiculata (L) Walp.); Fabaceae
+  Page 123: 21.  Lab lab or Dolichos bean (Lab lab purpureus var. typicus) ;
+  Page 125: 22.  French bean (Phaseolus vulgaris L); Fabaceae
+  Page 127: 23.  Broad beans (Vicia faba L.); Fabaceae
+  Page 128: 24.  Peas (Pisum sativum L.); Fabaceae
+  Page 129: 25.  Annual moringa (Moringa oleifera L.); Moringaceae
+  Page 131: 26.  Baby corn (Zea mays); Poaceae
+  Page 133: 1.  Cabbage (Brassica oleracea var. Capitata); Brassicaceae
+  Page 138: 2.  Cauliflower (Brassica oleracea var. botrytis); Brassicaceae
+  Page 142: 1.  Carrot (Daucus carota L.); Umbelliferae
+  Page 144: 2.  Radish (Raphanus sativus L.); Brassicaceae
+  Page 146: 3.  Beetroot (Beta vulgaris L.); Chenopodiaceae
+  Page 148: 4.  Potato (Solanum tuberosum L.); Solanaceae
+  Page 152: 5.  Sweetpotato (Ipomoea batatas (L) Lam); Convolvulaceae
+  Page 153: 6.  Tapioca (Manihot esculenta Crantz.) ; Euphorbiaceae
+  Page 157: 7. Elephant foot yam (Amorphophallus campanulatus Blume); syn: (A.
+  Page 159: 8.  Taro (Colocasia esculenta L. Scott.) Araceae
+  Page 160: 9. Dioscorea (Dioscorea alata L. and  Dioscorea esculenta L.)
+  Page 161: 10. Chinese potato (Coleus parviflorus L.; Syn : Solenostemon
+  Page 165: 2.  Big onion or common onion (Allium cepa var. cepa); Alliaceae
+  Page 170: 1.  Amaranthus (Amaranthus sp L.); Amaranthaceae
+  Page 172: 2.  Curry Leaf (Murraya koenigii Linn. Sprengal); Rutaceae
+  Page 179: 1.  Pepper (Piper nigrum L.) ; Piperaceae
+  Page 182: 2.  Cardamom (Elettaria cardamomum L.); Zingiberaceae
+  Page 185: 3.  Turmeric (Curcuma longa  Val.); Zingiberaceae
+  Page 188: 4.  Ginger (Zingiber officinale Rosc.); Zingiberaceae
+  Page 190: 1.  Clove (Syzigium aromaticum (L.) Merrill & Perry); Myrtaceae
+  Page 192: 2.  Nutmeg (Myristica fragrans Houtt.); Myristicaceae
+  Page 194: 3.  Cinnamon (Cinnamomum zeylanicum Blume.); Lauraceae
+  Page 196: 4. Tamarind (Tamarindus indicus L.); Caesalpiniaceae
+  Page 198: 5. Allspice (Pimenta dioica Lindl.); Myrtaceae
+  Page 199: 1.  Coriander (Coriandrum sativum L.) ; Apiaceae
+  Page 201: 2.  Fenugreek (Trigonella foenum-graecum L.); Leguminosae
+  Page 202: 3.  Fennel (Foeniculum vulgare Mill.); Apiaceae
+  Page 204: 1.  VANILLA (Vanilla planifolia); Orchidaceae
+  Page 206: 1.  Tea (Camellia sinensis L. O. Kuntze.); Camelliaceae
+  Page 210: 2. Coffee (Coffea arabica L.; Coffea canephora Pierre ex Frechna) ;
+  Page 215: 3. Cashew (Anacardium occidentale L.); Anacardiaceae
+  Page 217: 4.  Cocoa (Theobroma cacao L.); Malvaceae
+  Page 221: 5.  Rubber (Hevea brasiliensis Muell-Arg.) ; Euphorbiaceae
+  Page 226: 6.  Coconut (Cocos nucifera); Palmae
+  Page 232: 1. Micronutrients (Soil application / tree / year)
+  Page 237: 7.  Arecanut  (Areca catechu L.) ; Palmae
+  Page 239: 8.  Oil Palm (Elaeis guineensis Jacq); Palmae
+  Page 242: 9.  Palmyrah (Borassus flabellifer); Palmae
+  Page 244: 10.  Betelvine (Piper betel); Piperaceae
+  Page 247: 1.  Glory lily (Gloriosa superba); Colchicaceae
+  Page 249: 2.  Coleus (Coleus forskohlii); (Lamiaceae)
+  Page 250: 3. Senna (Cassia angustifolia Vahl.); Leguminosae
+  Page 251: 4.  Periwinkle (Catharanthus roseus); Apocynaceae
+  Page 252: 5.  Medicinal solanum (Solanum viarum Clarke.) ; Solanaceae
+  Page 253: 1. Lemon grass (Cymbopogon flexuosus); Poaceae
+  Page 254: 2.  Citronella (Cymbopogon winterianus); Poaceae
+  Page 255: 3.  Palmarosa (Cymbopogon martinii var. motia (Roxv) Wats.); Poaceae
+  Page 256: 4. Geranium (Pelargonium graveolens (L) Hervitt.); Geraniaceae
+  Page 257: 5.  Patchouli (Pogostemon patchouli Hook.); Labiatae
+  Page 258: 6.  Mint (Mentha  spp); Labiatae
+  Page 262: 1.  Rose (Rosa sp.); Rosaceae
+  Page 266: 3.  Mullai (Jasminum auriculatum Vahle.); Oleaceae
+  Page 268: 5.  Crossandra (Crossandra infundibuliformis L.); Acanthaceae
+  Page 272: 7.  Marigold (African marigold) (Tagetes erecta L.); Asteraceae
+  Page 273: 8.  Tuberose (Polianthes tuberosa L.); Amaryllidaceae
+  Page 275: 9.  Nerium (Nerium indicum Mill.); Apocynaceae
+  Page 276: 10.  Golden Rod (Solidago spp.); Asteraceae
+  Page 278: 1.  Cut Rose (Rosa sp.); Rosaceae
+  Page 281: 2. Cut Chrysanthemum (Dendranthema grandiflora); Asteraceae
+  Page 283: 3. Carnation (Dianthus caryophyllus) ; Caryophyllaceae
+  Page 285: 4.  Anthurium (Anthurium andreanum); Araceae
+  Page 287: 5. Dendrobium orchid (Dendrobium sp.); Orchidaceae
+  Page 287: 1. Bacterial soft and Brown rot (Erwinia spp.)
+  Page 287: 2. Bacterial Brown spot (Acidovorax sp.)
+  Page 287: 3. Blackrot (Pythium sp.and Phytopthora sp.)
+  Page 288: 6.  Lilium (Lilium sp.); Liliaceae
+  Page 289: 7.  Gladiolus (Gladiolus spp) ; Iridaceae
+  Page 291: 8.  Gerbera (Gerbera jamesonii) ; Asteraceae
+  Page 293: 9.  China Aster (Callistephus chinensis); Asteraceae
+
+D. CROP TITLE LINES (<= 35 CHARS, NO PERIOD, STARTING WITH CROP WORD):
+  Page   3: 1.  Tomato
+  Page   3: 4.  Chilli
+  Page   4: 4. Potato
+  Page  75: Tomato early blight
+  Page  76: Tomato spotted wilt
+  Page  88: Chilli F1 hybrid
+  Page  91: Chilli mosaic
+  Page 150: Potato tuber moth
+  Page 164: Onion fly
+  Page 229: Groundnut,
+  Page 298: Tomato
+  Page 298: Tomato
+  Page 299: Chilli
+  Page 300: chilli)
+  Page 300: chilli)
+  Page 300: chilli)
+  Page 300: chilli)
+  Page 304: potato
+  Page 305: Onion
+  Page 316: Tomato
+  Page 317: TOMATO
+  Page 337: Tomato varieties
+  Page 337: Tomato hybrids PL
+  Page 337: Chillies
+  Page 338: Tomato
+  Page 338: Onion
+  Page 339: Onion
+  Page 343: Tomato
+  Page 344: Tomato
+  Page 344: Onion
+  Page 345: Potato
+  Page 347: Tomato
+  Page 355: Paddy straw cost + transport
+  Page 356: Paddy straw cost + transport
+  Page 373: TOMATO
+  Page 373: ONION
+  Page 373: CHILLIES
+  Page 374: POTATO
+  Page 378: Tomato
+  Page 380: Chillies
+  Page 380: chillies
+  Page 391: Tomato Seed Extractor
+  Page 404: Tomato
+  Page 410: Potato
+  Page 412: Tomato
+  Page 413: Chilli
+  Page 417: Tomato
+  Page 417: Chillies
+  Page 417: Onion
+  Page 418: Onion
+  Page 422: Tomato
+  Page 422: Onion
+  Page 422: Potato
+  Page 424: Tomato
+  Page 425: Chillies
+  Page 427: tomato hybrid H24 x CLN 2123 A
+
+E. PAGE RANGES (WHERE CROP TERMS OCCUR AT LEAST 5 TIMES ON PAGE):
+  tomato      : 391
+  onion       : 166, 400
+  potato      : None
+  wheat       : None
+  rice        : 353
+  maize       : 131
+  chilli      : 92, 300
+  cotton      : None
+  sugarcane   : None
+  groundnut   : None
+
+F. LAYOUT SAMPLES (FIRST PAGE FROM SECTION C OR D AND THE NEXT PAGE):
+
+--- Layout Sample for: TOMATO ---
+  Found heading match on Page 71.
+  >>> Page 71 (First 45 non-empty lines):
+    [ 1] 57
+    [ 2] Part II
+    [ 3] Vegetables
+    [ 4] Chapter A
+    [ 5] 3.  Fruit vegetables
+    [ 6] 1.  Tomato (Solanum lycopersicum L.); Solanaceae
+    [ 7] Varieties
+    [ 8] PKM 1, CO 3 (Marutham) and Paiyur 1
+    [ 9] Hybrids
+    [10] TNAU Tomato Hybrid CO 3, Arka Rakshak, Arka Samrat
+    [11] Soil
+    [12] Well drained loamy soil rich in organic matter with a pH range of 6.5 - 7.5.
+    [13] Season of sowing
+    [14] May - June and November - December
+    [15] Nursery bed preparation
+    [16] Apply FYM 10 kg, Neemcake 1 kg, VAM 50 g, enriched Superphosphate 100 g and
+    [17] Furandon 10 g per square metre before sowing.
+    [18] Pseudomonas fluorescens @ 10g/m2
+    [19] Seed rate
+    [20] Varieties
+    [21] :  300-350 g / ha
+    [22] Hybrids
+    [23] :  100-150 g / ha
+    [24] Seed treatment
+    [25] Treat the seeds with Trichoderma viride 4 g or Pseudomonas fluorescens 10 g or
+    [26] Carbendazim 2 g per kg of seeds 24 hours before sowing. Just before sowing, treat the
+    [27] seeds with Azospirillum @ 40 g / 400 g of seeds. Sow in lines at 10 cm apart in raised
+    [28] nursery beds and cover with sand.
+    [29] Protected nursery
+    [30]  Prepare the nursery area of 3 cents with slanting slope of 2 % for the seedling
+    [31] production to cover 1 ha.
+    [32]  Cover the nursery area with 50 % shade net and cover the sides using 40/50 mesh
+    [33] insect proof nylon net.
+    [34]  Form raised beds of 1 m width and convenient length and place HDPV pipes at 2m
+    [35] interval for further protection with polythene sheets during rainy months.
+    [36]  Mix sterilized cocopeat @ 300 kg with 5 kg neem cake along with Azospirillum and
+    [37] Phosphobacteria each @ 1 kg. Approximately 1.2 kg of cocopeat is required for filling
+    [38] one protray. 238 protrays (98 cells) are required for the production of 23,334
+    [39] seedlings, which are required for one hectare adopting a spacing of 90 x 60 x 60 cm
+    [40] in paired row system.
+    [41]  Sow the treated seeds in protrays @ one seed per cell.
+    [42]  Cover the seeds with cocopeat and keep the trays one above the other and cover
+    [43] with a polythene sheet till germination starts
+    [44]  After six days, place the protrays with germinated seeds individually on the raised
+    [45] beds inside the shade net
+  >>> Page 72 (First 45 non-empty lines):
+    [ 1] 58
+    [ 2] Field preparation
+    [ 3] Plough the land to fine tilth. Thoroughly prepare the field with the addition of FYM @
+    [ 4] 25 t/ ha and form ridges and furrows at a spacing of 60 cm. Apply 2 kg/ha of Azospirillum
+    [ 5] and 2 kg/ha of Phosphobacteria by mixing with 50 kg of FYM. Irrigate the furrows and
+    [ 6] transplant 25 days old seedlings on the sides of  ridges. Life irrigation to be given on 3rd day
+    [ 7] of planting.
+    [ 8] Spacing
+    [ 9] PKM 1, Paiyur 1, COTH 2, TNAU Tomato Hybrid CO 3
+    [10] : 60 x 45 cm
+    [11] CO 3
+    [12] : 45 x 30 cm
+    [13] Mulching
+    [14] Mulch with black LDPE sheets of 25 micron thickness and bury both the ends into the soil to a
+    [15] depth of 10 cm
+    [16] Weed control
+    [17] Apply Pendimethalin 1.0 kg a.i./ha or Fluchloralin 1.0 kg a.i / ha as pre-emergence
+    [18] herbicide, followed by hand weeding once  at 30 days after planting.
+    [19] Irrigation
+    [20] After establishment of seedlings, irrigate at weekly intervals.
+    [21] Layout and planting for drip irrigation & fertigation
+    [22]  Apply FYM @ 25 t / ha as basal before last ploughing.
+    [23]  Apply 2 kg/ha of Azospirillum and 2 kg/ha Phosphobacteria by mixing with 50 kg of
+    [24] FYM.
+    [25]  Apply 75 % total recommended dose of superphosphate ie 1172 kg / ha as basal.
+    [26]  Install the drip irrigation with main and sub main pipes and place lateral tubes at an
+    [27] interval of 1.5 m.
+    [28]  Place the drippers in lateral tubes at an interval of 60 cm and 50 cm spacing with 4
+    [29] LPH and 3.5 LPH capacities respectively.
+    [30]  Form raised beds of 120 cm width at an interval of 30 cm and place the laterals at the
+    [31] centre of each bed.
+    [32]  Before planting, wet the beds using drip system for 8-12 hrs.
+    [33]  Planting to be done at a spacing of 90 x 60 x 60 cm in the paired row system, using
+    [34] ropes marked at 60 cm spacing.
+    [35]  Spray Pendimethalin 1.0 kg a.i. / ha or Fluchloralin 1.0 kg a.i / ha as pre-emergence
+    [36] herbicide at 3rd day after planting.
+    [37]  Gap filling has to be done at 7th day after transplanting.
+    [38] Manuring
+    [39] Varieties
+    [40] Basal dose
+    [41] : FYM 25 t/ha, NPK 75:100:50 kg / ha
+    [42] Borax 10 kg, Zinc sulphate 50 kg / ha
+    [43] Top dressing
+    [44] : 75 kg N/ha on 30th day of planting or during earthing up.
+    [45] Hybrids
+
+--- Layout Sample for: CHILLI ---
+  Found heading match on Page 87.
+  >>> Page 87 (First 45 non-empty lines):
+    [ 1] 73
+    [ 2] 4.  Chilli (Capsicum annuum L.); Solanaceae
+    [ 3] Varieties
+    [ 4] K 1, K 2, CO 1,CO 2,CO 3, CO 4 (vegetable type), PKM 1, PMK 1 (for semi-dry
+    [ 5] conditions in Southern Districts), PLR1 (for coastal regions of North - East Tamil Nadu) and
+    [ 6] KKM (Ch) 1.
+    [ 7] Hybrids : TNAU Chilli Hybrid CO 1
+    [ 8] Soil : Well drained loamy soil rich in organic matter with pH range 6.5-7.5.
+    [ 9] Season of sowing
+    [10] January – February, June – July and September - October
+    [11] Seed rate
+    [12] Varieties
+    [13] : 1.0 kg / ha.
+    [14] Hybrids
+    [15] : 200 - 250  g / ha.
+    [16] Nursery area
+    [17] : 100 sq.m / ha.
+    [18] Seed treatment
+    [19] Treat the seeds with Trichoderma viride @ 4 g / kg or Pseudomonas fluorescens
+    [20] @ 10 g/ kg and sow in lines spaced at 10 cm in raised nursery beds and cover with sand.
+    [21] Watering with rose can has to be done daily. Drench the nursery with Copper oxychloride @
+    [22] 2.5  g/l of water at 15 days interval against damping off disease. Apply Carbofuran 3 G at
+    [23] 10 g/sq.m. at the time of sowing.
+    [24] Protected nursery
+    [25]  Prepare the nursery area of 3 cents with slanting slope of 2 % for the seedling
+    [26] production to cover 1 ha.
+    [27]  Cover the nursery area with 50 % shade net and cover the sides using 40 / 50 mesh
+    [28] insect proof nylon net.
+    [29]  Form raised beds of 1 m width and convenient length and place HDPV pipes at 2m
+    [30] interval for further protection with polythene sheets during rainy months.
+    [31]  Mix sterilized cocopeat @ 300 kg with 5 kg neem cake along with Azospirillum and
+    [32] phosphobacteria each @ 1 kg. Approximately 1.2 kg of cocopeat is required for filling
+    [33] one protay. 300 protrays (98 cells) are required for the production of 29,000
+    [34] seedlings, which are required for one hectare adopting a spacing of 90 x 60 x 45 cm
+    [35] in a paired row system.
+    [36]  Sow the treated seeds in protrays @ 1 seed per cell.
+    [37]  Cover the seeds with cocopeat and keep the trays one above the other and cover
+    [38] with a polythene sheet till germination starts.
+    [39]  After 6 days, place the protrays with germinated seedlings individually on the raised
+    [40] beds inside the shade net.
+    [41]  Water with rose-can every day upto seed germination. Drench with 19:19:19 @ 0.5%
+    [42] (5g/l) at 18 days after sowing.
+    [43] Field preparation
+    [44] Thoroughly prepare the field with the addition of FYM @ 25 t/ ha and form ridges and
+    [45] furrows at a spacing of 60 cm. Apply 2 kg/ha of Azospirillum and 2 kg / ha of
+  >>> Page 88 (First 45 non-empty lines):
+    [ 1] 74
+    [ 2] Spacing
+    [ 3] Varieties
+    [ 4] : 60 x 45 cm
+    [ 5] Hybrids
+    [ 6] : 75 x 60 cm
+    [ 7] Weed control
+    [ 8] Apply Pendimethalin 1.0 kg a.i. / ha or Fluchloralin 1.0 kg a.i. / ha as pre-emergence
+    [ 9] herbicide followed by hand weeding once 30 days after planting.
+    [10] Irrigation
+    [11] Irrigate at weekly intervals.
+    [12] Layout and planting for drip irrigation and fertigation
+    [13]  Apply FYM @ 25 t / ha as basal before last ploughing.
+    [14]  Apply 2 kg / ha of Azospirillum and 2 kg/ha Phosphobacteria by mixing with 20 kg of
+    [15] FYM.
+    [16]  Apply 75 % total recommended dose of superphosphate i.e. 375 kg / ha as basal.
+    [17]  Install the drip irrigation with main and sub main pipes and place lateral tubes at an
+    [18] interval of 1.5 m.
+    [19]  Place the drippers in lateral tubes at an interval of 60 cm and 50 cm spacing with 4
+    [20] LPH and 3.5 LPH capacities respectively.
+    [21]  Form raised beds of 120 cm width at an interval of 30 cm and place the laterals at the
+    [22] centre of each bed.
+    [23]  Before planting wet the beds using drip system for 8-12 hrs.
+    [24]  Planting to be done at a spacing of 90 x 60 x 45 cm in the paired row system, using
+    [25] ropes marked at 60 cm spacing.
+    [26]  Spray Pendimethalin 1.0 kg a.i. / ha or Fluchloralin 1.0 kg a.i / ha as pre-emergence
+    [27] herbicide at 3rd day after planting.
+    [28]  Gap filling to be done at 7th day after transplanting.
+    [29] Manuring
+    [30] Varieties
+    [31] Basal dose
+    [32] : FYM 25 t/ha, NPK 30:60:30 kg/ ha.
+    [33] Potassium as K2SO4 for quality improvement. Application of
+    [34] potassium
+    [35] in the form of potassium sulphate will increase quality of chilli.
+    [36] Top dressing
+    [37] : 30 kg N/ha in equal splits on 30, 60 and 90 days after planting.
+    [38] Hybrids
+    [39] Basal dose
+    [40] : FYM 30 t / ha, NPK 30:80:80 kg / ha.
+    [41] Top dressing
+    [42] : 90 kg N / ha in equal splits on 30, 60 and 90 days after planting.
+    [43] Micronutrients : 12.5kg Borax /ha for boron deficient soils
+    [44] Fertigation schedule
+    [45] Chilli F1 hybrid
+
+--- Layout Sample for: ONION ---
+  Found heading match on Page 165.
+  >>> Page 165 (First 45 non-empty lines):
+    [ 1] 151
+    [ 2] Market information
+    [ 3] Crop Growing districts
+    [ 4] Perambalur, Trichy, Dindigul, Namakkal, Coimbatore,
+    [ 5] Erode, Tirunelveli
+    [ 6] Major markets in Tamil
+    [ 7] Nadu
+    [ 8] Dindigul, Palani, Palladam, Madurai, Trichy,
+    [ 9] Ottanchathiram, Coimbatore and Chennai
+    [10] Preferred Varieties
+    [11] Co (On) 5
+    [12] Grade Specification
+    [13] Shape, Size, skin colour, moisture content
+    [14] 2.  Big onion or common onion (Allium cepa var. cepa); Alliaceae
+    [15] Varieties
+    [16] Bellary Red, Pusa Red, NP 53, Arka Niketan, Arka Kalyan, Agri Found Light Red
+    [17] and  Agri Found Dark Red
+    [18] Soil
+    [19] Red loam to black soils with good drainage facilities. The optimum pH is 5.8-6.5.
+    [20] Season
+    [21] May – June. Mild season is preferred.
+    [22] Seed rate and Sowing: 7.5 kg/ha. Treat the seeds with Azospirillum @ 400 g/kg of seed
+    [23] using rice gruel as adhesive, dry under shade for 30 minutes and sow them. Apply VAM 1
+    [24] kg/sq. m in the beds along with FYM 10 kg/sq.m before sowing.
+    [25] Preparation of main field: Plough the land to a fine tilth and incorporate 25 t/ha of FYM at
+    [26] the time of last ploughing. Form ridges and furrows at 45 cm spacing. Plant 45 days old
+    [27] seedlings at 10 cm apart on both the sides of the ridges.
+    [28] Irrigation
+    [29] Irrigate at planting and on third day and later at weekly intervals.
+    [30] Application of fertilizers
+    [31] Apply FYM 25 t/ha, Azospirillum 2 kg and Phosphobacteria 2 kg/ha, N 50 kg, P 150
+    [32] kg and K 75 kg/ha as basal dose and N 50 kg/ha as top dressing 30 days after planting.
+    [33] Apply Zinc sulphate as basal dose @ 50 kg/ha at the time of last ploughing.
+    [34]  Apply 10 kg CuSO4 as enriched FYM (1:10 ratio) as basal.
+    [35]  Foliar spraying of 0.2 % CuSO4 twice on 30 days after sowing and 10 days later.
+    [36] Plant protection
+    [37] Pests
+    [38] Thrips
+    [39] 
+    [40] Spray any one of the following insecticides: Dimethoate 30 EC @ 1.3 ml/lit. / Fipronil
+    [41] 80 WG @ 1.5 g/10 lit. /Methyl demeton 25 EC 2 ml/lit.
+    [42] Root grub
+    [43] 
+    [44] Drench the soil with chlorpyriphos 20 EC @ 5 lit/ha
+    [45] Nematode
+  >>> Page 166 (First 45 non-empty lines):
+    [ 1] 152
+    [ 2] 
+    [ 3] Spray mancozeb @ 2 g/l or copper oxychloride @ 2.5 g/l or tebuconazole 25.9%
+    [ 4] m/m EC @ 1 g/l or metiram 55 % a.i. + pyraclostrobin 5 % a.i. @ 2 g/ l. Add teepol @
+    [ 5] 0.5 ml/l of spray fluid.
+    [ 6] CIB recommendation
+    [ 7] 
+    [ 8] Spray tebuconazole 25.9% m/m EC @ 1 g/l or metiram 55 % a.i. + pyraclostrobin 5
+    [ 9] % a.i. @ 2 g/ lit
+    [10] Yield: 15 – 18 t/ha in 140 – 150 days.
+    [11] Market information
+    [12] Crop Growing districts
+    [13] Perambalur,Trichy,Tiruppur,Dindigul,Namakkal,Tirunelveli
+    [14] Major markets in Tamil
+    [15] Nadu
+    [16] Ottanchathiram, Koyambedu, Dindigul, Coimbatore
+    [17] Grade Specification
+    [18] Colour and Size
+    [19] Extra large onion (>6 cm dia.), Medium (4-6 cm dia.),
+    [20] Small (2-4 cm dia.),
+    [21] Light Red, light purple colour
+    [22] Big onion and aggregatum onion production through fertigation
+    [23] Quality seedling production:
+    [24] 
+    [25] The seedlings of big / common bellary onion are produced in raised nursery beds.
+    [26] Nursery area of 12.5 cents with slanting slope of 2% is required for the seedling
+    [27] production to cover 1 ha.
+    [28] 
+    [29] For open / protected nursery, raised beds may be used, since the seeds are too
+    [30] small and the number of seedlings required is  very high.
+    [31] 
+    [32] Raised beds of 30 cm height and convenient length at an interval of 30cm between
+    [33] beds must be formed for sowing the seeds.
+    [34] 
+    [35] The beds are inoculated with Arbuscular mycorrhizae @ 1 kg / sq. m.
+    [36] Seed treatment and seed rate:
+    [37] 
+    [38] 2.5 kg of onion seeds are required to raise seedlings for one hectare of land.  The
+    [39] seeds are treated with Pseudomonas fluorescens @ 10g/ kg of seeds.
+    [40] Sowing :
+    [41]  The seeds of onion are small, and hence the seeds should be mixed with fine sand
+    [42] and sown in lines 10 cm apart.
+    [43]  After sowing, the seeds are covered by thin layer of sand and then by paddy straw.
+    [44] The nursery is watered through rose can twice a day regularly.
+    [45]  On tenth day, copper oxychloride @ 2g / litre of water is sprayed to protect the
+
+--- Layout Sample for: POTATO ---
+  Found heading match on Page 148.
+  >>> Page 148 (First 45 non-empty lines):
+    [ 1] 134
+    [ 2] 4.  Potato (Solanum tuberosum L.); Solanaceae
+    [ 3] Varieties
+    [ 4] Kufri Gridari, Kufri Jyoti, Kufri Muthu, Kufri Swarna, Kufri Thangam and Kufri Malar
+    [ 5] Soil and climate
+    [ 6] The soil should be friable, porous and well drained. The optimum pH range is 4.8 to
+    [ 7] 5.4. It is a cool weather crop. Potato is mostly grown as a rainfed crop. Cultivated in regions
+    [ 8] receiving a rainfall of 1200 - 2000 mm per annum.
+    [ 9] Season and planting
+    [10] Hills
+    [11] Summer
+    [12] : March – April
+    [13] Autumn
+    [14] : August – September
+    [15] Irrigated
+    [16] : January – February
+    [17] Plains
+    [18] October – November.
+    [19] Use disease free, well sprouted seed tubers weighing 40 – 50 g. Use Carbon disulphide
+    [20] 30 g/100 kg of tubers for breaking the dormancy and inducing sprouting of tubers. Plant the
+    [21] tubers at 20 cm apart.
+    [22] Seed rate
+    [23] 3,000 – 3,500 kg/ha.
+    [24] Preparation of field
+    [25] Prepare the land to fine tilth. Provide drainage channel along the inner edge of the
+    [26] terrace. Form ridges and furrows with a spacing of 45 cm between ridges.
+    [27] Spacing
+    [28] 60 x 30 x 20cm in paired row system
+    [29] Irrigation
+    [30] Irrigate the crop 10 days after planting. Subsequent irrigation should be given once
+    [31] in a week.
+    [32] Drip irrigation
+    [33] Install drip system with main and sub-main and place the inline laterals at the interval
+    [34] of 1.5. Place the drippers at the interval of 60 cm for 4 LPH or 50 cm for 3.5 LPH in the
+    [35] lateral system. Form the raised beds at 120 cm width at an interval of 30cm and place the
+    [36] laterals at the centre of each bed.
+    [37] Application of fertilizers
+    [38] Apply 15 t of FYM/ha, and 2 kg each of Azospirillum and Phosphobacteria as basal
+    [39] and 120 kg N, 240 kg P and 120 kg K/ha in two splits; half as basal and the balance as top
+    [40] dressing 30 days after sowing. Apply magnesium sulphate at 60 kg/ha, 75 kg S and  25 kg
+    [41] Znso4 ha-1 as basal dose.
+    [42] Fertigation
+    [43] Fertigation requirement
+    [44] 120: 240:120 kg of NPK / ha. Apply once in every three days throughout the
+    [45] cropping period.
+  >>> Page 149 (First 45 non-empty lines):
+    [ 1] 135
+    [ 2] Crop Stage
+    [ 3] Durat
+    [ 4] ion in
+    [ 5] days
+    [ 6] Fertiliz
+    [ 7] er
+    [ 8] grade
+    [ 9] Total
+    [10] fertilize
+    [11] r
+    [12] (kg/ha)
+    [13] Nutrient supplied
+    [14] % Requirement
+    [15] N
+    [16] P
+    [17] K
+    [18] N
+    [19] P
+    [20] K
+    [21] Planting to
+    [22] crop
+    [23] establishment
+    [24] 20
+    [25] 19:19:1
+    [26] 9+MN
+    [27] 63.15
+    [28] 12.00
+    [29] 12.0
+    [30] 12.0
+    [31] 10.0
+    [32] 5.0
+    [33] 10.0
+    [34] subtotal
+    [35] 12.00
+    [36] 12.0
+    [37] 12.00
+    [38] Vegetative
+    [39] 30
+    [40] 12-61-0
+    [41] 13-0.45
+    [42] Urea
+    [43] 39.34
+    [44] 106.67
+    [45] 63.82
+
+
+======================================================================
+FILE: master_crop_guide.pdf
+======================================================================
+
+A. NUMBER OF PAGES: 460
+
+B. CONTENTS PAGES (FIRST 15 PAGES, LINES ENDING IN 1-3 DIGITS):
+  Page  1: Chepauk, Chennai - 600 005
+  Page  1: Coimbatore - 641 003
+  Page  7: brd;id – 600 002
+  Page  9: Chennai  - 600 009
+  Page 11: Coimbatore 641 003
+  Page 13: 36 - 38
+  Page 13: 10 - 12
+  Page 13: 30 - 32
+  Page 13: 36, ADT 37, CORH 3, ASD 16,  TKM 9
+  Page 13: CO 4
+  Page 13: ADT 37, CORH 3, ASD 16,  TKM 9
+  Page 13: ADT 36
+  Page 13: 3*, ADT 39, ADT 38, CO 43 sub 1, CO 43
+  Page 13: CR 1009, CR 1009 sub 1, ADT 51,TRY 3
+  Page 13: September ADT 38, ADT 39, ADT 46, Co 50, Co 52, TKM 13,  TRY 3
+  Page 14: Imp.White Ponni, ADT (R) 46, TNAU Rice Hybrid CO 4
+  Page 14: TRY 1, TRY 2, TRY 3 and Co 43
+  Page 14: 37, CORH 3, ASD 16,  TKM 9
+  Page 14: 46, TNAU Rice TRY 3*, TNAU Rice Hybrid CO 4
+  Page 14: CORH 3,  TKM 9
+  Page 14: (July - Aug) Anna (R) 4, ADT 36, ADT 39, TKM 9, TKM 11
+  Page 14: ADT 36, ADT 37, CORH 3, ASD 16,  TKM 9
+  Page 14: 43, ADT (R) 46, TNAU Rice Hybrid CO 4
+  Page 14: ADT 37, CORH 3, ASD 16,  TKM 9
+  Page 14: ADT 36, ADT 37, CORH 3, ASD 16,  TKM 9
+  Page 14: CO 43, TRY 1, ADT(R) 46, ADT 38
+  Page 14: ADT 37, CORH 3, ASD 16,  TKM 9
+  Page 14: CR 1009, CR 1009 Sub 1, ADT 51
+  Page 14: Improved white ponni, TRY 3
+  Page 15: TRY 1, TRY 2, TRY 3 and Co 43
+  Page 15: ADT 36, ADT 37, CORH 3, ASD 16
+  Page 15: ADT 37, CORH 3, ASD 16
+  Page 15: ADT 36, ADT 37, CORH 3, ASD 16,  TKM 9
+  Page 15: ADT 37, CORH 3, ASD 16,  TKM 9
+  Page 15: Improved white ponni, TRY 3
+  Page 15: CR 1009, CR 1009 Sub 1, ADT 51
+  Page 15: Improved white ponni, TRY 3
+  Page 15: ADT 36, ADT 37, CORH 3, ASD 16,  TKM 9
+  Page 15: TNAU Rice Hybrid CO 4
+  Page 15: ADT 37, CORH 3, ASD 16,  TKM 9
+  Page 15: ADT 36, ADT 37, CORH 3, ASD 16,  TKM 9
+  Page 15: TNAU Rice ADT 49, ADT 39, ASD 19, CO 43
+  Page 15: ADT 37, CORH 3, ASD 16,  TKM 9
+
+C. NUMBERED CROP HEADINGS (NUMBERED NAME WITH LATIN NAME IN BRACKETS):
+  Page  13: 1. RICE (Oryza sativa L.)
+  Page 134: 3. WHEAT (Triticum aestivum.)
+  Page 244: 1. Micronutrients (Soil application / tree / year)
+  Page 297: 7. SUGARCANE (Saccharum officinarum)
+  Page 320: 8. SWEET SORGHUM (Sorghum bicolor)
+
+D. CROP TITLE LINES (<= 35 CHARS, NO PERIOD, STARTING WITH CROP WORD):
+  Page   3: RICE
+  Page   3: 4. Maize
+  Page   3: WHEAT
+  Page   3: 1. Groundnut
+  Page   4: 1. Cotton
+  Page   4: SUGARCANE
+  Page  13: 1. RICE (Oryza sativa L.)
+  Page  15: Rice ADT 49, ADT 39,
+  Page  18: Rice colour
+  Page  19: Rice colour
+  Page  20: Rice colour
+  Page  20: Rice colour
+  Page  21: Rice colour
+  Page  22: Rice colour
+  Page  23: Rice CO 52
+  Page  23: Rice colour
+  Page  24: Rice colour
+  Page  25: Rice colour
+  Page  26: Rice colour
+  Page  27: Rice ADT 51
+  Page  27: Rice colour
+  Page  40: rice is seen
+  Page  44: rice
+  Page  53: Paddy
+  Page  53: Paddy
+  Page  54: Paddy
+  Page  55: Paddy
+  Page  56: RICE AND RICE PRODUCTS
+  Page  56: Rice husk
+  Page  56: Rice bran
+  Page  56: Rice bran oil
+  Page  57: Rice polishing
+  Page  57: Rice (1)
+  Page  58: Rice (2)
+  Page  58: Rice - SRI (3)
+  Page  58: Rice - SRI (4)
+  Page  59: Rice - SRI – White Ponni (5)
+  Page  59: Rice - SRI (6)
+  Page  59: Rice - SRI (7)
+  Page  60: Rice (8)
+  Page  60: Rice (9)
+  Page  60: Rice (10)
+  Page  61: Rice (11)
+  Page  61: Rice(12)
+  Page  61: Rice (13)
+  Page  62: Rice (14)
+  Page  72: Rice
+  Page  72: Rice
+  Page  72: Rice
+  Page  72: Rice
+  Page  73: Rice
+  Page  73: RICE - VARIETAL SEED PRODUCTION
+  Page  90: Rice weevil,
+  Page 115: MAIZE (Zea mays L.)
+  Page 117: Maize - Hybrid (1)
+  Page 118: Maize - Hybrid (2)
+  Page 127: MAIZE - VARIETAL SEED PRODUCTION
+  Page 128: MAIZE - HYBRID SEED PRODUCTION
+  Page 134: 3. WHEAT (Triticum aestivum.)
+  Page 135: Wheat - Hills(1)
+  Page 136: Wheat - Plains (2)
+  Page 148: 720 (Rice
+  Page 148: 740 (Rice
+  Page 148: 610 (Rice
+  Page 154: (Rice fallows)
+  Page 156: Rice fallows (January - February)
+  Page 157: 500 (rice
+  Page 157: Rice fallows - ADT 3
+  Page 185: Rice fallows
+  Page 200: Groundnut (1)
+  Page 200: Groundnut (2)
+  Page 200: Groundnut (3)
+  Page 207: Groundnut
+  Page 207: (Groundnut bud
+  Page 241: Groundnut,
+  Page 264: Rice Fallow
+  Page 265: Rice
+  Page 265: cotton (2.5% span
+  Page 265: Rice
+  Page 266: cotton with good
+  Page 266: cotton - 24.4 mm,
+  Page 267: cotton with 28%
+  Page 269: Cotton -Variety (1)
+  Page 270: Cotton - Variety (2)
+  Page 276: RICE FALLOW COTTON
+  Page 288: Cotton mealy bug
+  Page 292: COTTON – VARIETAL SEED PRODUCTION
+  Page 293: COTTON - HYBRID SEED PRODUCTION
+  Page 301: Sugarcane (1)
+  Page 302: Sugarcane (2)
+  Page 302: Sugarcane (3)
+  Page 310: SUGARCANE
+  Page 357: Paddy straw cost + transport
+  Page 358: Paddy straw cost + transport
+  Page 361: Cotton
+  Page 361: Maize
+  Page 361: Paddy straw
+  Page 361: Sugarcane trash
+  Page 361: Wheat
+  Page 372: Rice
+  Page 372: Maize
+  Page 372: Groundnut
+  Page 372: Sugarcane
+  Page 412: Sugarcane
+  Page 412: Cotton
+  Page 412: Tomato
+  Page 414: Sugarcane
+  Page 414: Tomato
+  Page 414: rice
+  Page 426: Cotton
+  Page 426: Cotton
+  Page 426: Cotton
+  Page 426: Cotton
+  Page 426: Cotton
+  Page 426: Cotton
+  Page 426: Cotton
+  Page 426: Cotton
+  Page 426: Cotton
+  Page 426: Cotton
+  Page 426: Cotton
+  Page 426: Cotton
+  Page 426: Cotton
+  Page 426: Cotton
+  Page 426: Cotton
+  Page 426: Cotton
+  Page 426: Cotton
+  Page 426: Cotton
+  Page 426: Cotton
+  Page 426: Cotton
+  Page 427: Cotton
+  Page 427: Cotton
+  Page 427: Cotton
+  Page 427: Cotton
+  Page 427: Cotton
+  Page 427: Cotton
+  Page 427: Cotton
+  Page 427: Cotton
+  Page 427: Cotton
+  Page 427: Cotton
+  Page 427: Cotton
+  Page 427: Cotton
+  Page 427: Cotton
+  Page 427: Cotton
+  Page 427: Cotton
+  Page 427: Cotton
+  Page 427: Cotton
+  Page 427: Cotton
+  Page 427: Cotton
+  Page 427: Cotton
+  Page 427: Cotton
+  [Reached cap of 150 lines]
+
+E. PAGE RANGES (WHERE CROP TERMS OCCUR AT LEAST 5 TIMES ON PAGE):
+  tomato      : None
+  onion       : 447
+  potato      : None
+  wheat       : None
+  rice        : 13-16, 28, 34, 39-40, 42-44, 47, 49, 51-57, 402, 406-407, 436, 441, 456
+  maize       : 116, 431
+  chilli      : None
+  cotton      : 271, 281-283, 426-427
+  sugarcane   : 299, 307, 317
+  groundnut   : 197, 201, 430-432
+
+F. LAYOUT SAMPLES (FIRST PAGE FROM SECTION C OR D AND THE NEXT PAGE):
+
+--- Layout Sample for: TOMATO ---
+  Found heading match on Page 412.
+  >>> Page 412 (First 45 non-empty lines):
+    [ 1] 416
+    [ 2] •
+    [ 3] To remove salt encrustation, 30 per cent commercial hydrochloric acid can been
+    [ 4] used at the rate of one liter per one m3 of system discharge.
+    [ 5] •
+    [ 6] To remove algae and fungal clogging 5 to 500 ppm sodium hydrochloride (10 per
+    [ 7] cent chlorine) can be used.
+    [ 8] Maintenance of drip system
+    [ 9] •
+    [10] Back washing and sand filters has to be cleaned
+    [11] •
+    [12] Frequent cleaning of emitters and drippers
+    [13] •
+    [14] Flushing at every irrigation
+    [15] •
+    [16] Cleaning of sub main and main pipes
+    [17] •
+    [18] Cleaning of PVC pipes and laterals and acid or chlorine may be used to remove
+    [19] clogging.
+    [20] Water used and yield of crops in micro and conventional irrigation methods
+    [21] Crop
+    [22] Methods of
+    [23] irrigation
+    [24] Water
+    [25] require-
+    [26] ment
+    [27] (cm)
+    [28] % water
+    [29] saving
+    [30] Yield kg ha-1
+    [31] % increase
+    [32] in yield
+    [33] Water use
+    [34] efficiency (kg ha
+    [35] mm-1)
+    [36] Banana
+    [37] Drip
+    [38] 97.00
+    [39] 45.00
+    [40] 87500
+    [41] 52.00
+    [42] 90.20
+    [43] Surface
+    [44] 176.00
+    [45] -
+  >>> Page 413 (First 45 non-empty lines):
+    [ 1] 417
+    [ 2] 1. Bucket kit system
+    [ 3] Bucket kit system is designed for kitchen garden suitable for women, marginal  and
+    [ 4] small  farmers. It consists of a bucket (15 lit.) 10 metre long lateral  (12mm)  fitted  with
+    [ 5] drippers  (4 LPH),  which can irrigate about 100 plants in approximately  15 m2 area.  The
+    [ 6] bucket  is placed  at a height of 1m (3 feet) and water is filled for 4 to 5 times daily.
+    [ 7] 2. Drum kit system
+    [ 8] This system is ideally suitable to kitchen garden and  small  commercial  vegetable
+    [ 9] growers. The drum is having 200 liter capacity which would supply water approximately 500
+    [10] plants by filling the drum twice daily. It consists of lateral (16mm and 12mm). One  number
+    [11] of 16mm  lateral  and  five 12mm laterals are used. This system could cover an area of 120
+    [12] m2 (3 cents).
+    [13] 3. Micro sprinkler system
+    [14] Micro sprinkler kit is suitable for farmers with access to pressurised water. It is very
+    [15] useful for groundnut, vegetables, nurseries  home gardens,  and lawns etc. It can be
+    [16] connected  with a tap from  an overhead tank or a domestic water pump. It consists of 15
+    [17] micro sprinklers with pipes irrigating an area of 250 m2 (6 cents). Fertigation can also be
+    [18] done through this method.
+    [19] Sl.
+    [20] No.
+    [21] Item
+    [22] Selling Cost/Unit
+    [23] Area covered
+    [24] by the kits
+    [25] 1.
+    [26] Bucket Kit (Drip system)
+    [27] Rs.225
+    [28] 20 m2 (0.5 cent)
+    [29] 2.
+    [30] Drum  Kit (Drip system)
+    [31] Rs.600
+    [32] (Excluding Drum Cost)
+    [33] 120 m2 (3.0 cents)
+    [34] 3.
+    [35] Micro sprinkler kit
+    [36] Rs.900
+    [37] 240 m2 (6.0 cents)
+    [38] Fertigation
+    [39] Fertigation is a method of fertilizer application in which fertilizer is incorporated
+    [40] within the irrigation water by the drip system. In this system fertilizer solution  is distributed
+    [41] evenly  in irrigation.  The availability of nutrients is very high therefore the efficiency is
+    [42] more.  In this method  liquid  fertilizer as well as water soluble fertilizers are used. By this
+    [43] method, fertilizer  use efficiency  is increased  from 80 to 90 per cent.
+    [44] Fertilizer efficiencies of various application methods
+    [45] Nutrient
+
+--- Layout Sample for: CHILLI ---
+  No heading match in section C or D for 'chilli' in this file.
+
+--- Layout Sample for: ONION ---
+  No heading match in section C or D for 'onion' in this file.
+
+--- Layout Sample for: POTATO ---
+  No heading match in section C or D for 'potato' in this file.
+
+

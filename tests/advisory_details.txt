@@ -1,0 +1,128 @@
+================================================================================
+CASE T4: onion seed
+================================================================================
+Question: Which onion variety and seed rate are recommended?
+Crop: onion
+Refused: False
+Refusal Reason: None
+--------------------------------------------------------------------------------
+FULL ANSWER / MESSAGE:
+For small onion (Aggregatum), the recommended varieties are CO 1, CO 2, CO 3, CO 4, MDU 1, and CO (On) 5 [P1]. The seed rate is 1000 kg/ha for seed bulbs or 2.5 kg/ha for seeds [P1].
+
+For big onion (common onion), the recommended varieties are Bellary Red, Pusa Red, NP 53, Arka Niketan, Arka Kalyan, Agri Found Light Red, and Agri Found Dark Red [P2]. The seed rate is 7.5 kg/ha [P2].
+--------------------------------------------------------------------------------
+SOURCES (5 cited):
+  [P1] Pages: 163 | Score: 0.5882
+       First 120 chars: 149 Chapter D 6. Bulb vegetables 1. Onion - Small onion (Aggregatum) (Allium cepa var. aggregatum); Alliaceae Varieties
+  [P2] Pages: 164-165 | Score: 0.5440
+       First 120 chars: oxychloride @ 2.5 g/l or tebuconazole 25.9% m/m EC @ 1 g/l or metiram 55 % a.i. + pyraclostrobin 5 % a.i. @ 2 g/ l. Add
+  [P3] Pages: 167-168 | Score: 0.5430
+       First 120 chars: spacing of 15 cm between rows (of 7 rows within the bed) and 10 cm between plants.  A total population of 4,70,000 seed
+  [P4] Pages: 166-167 | Score: 0.4547
+       First 120 chars: sowing the seeds.  The beds are inoculated with Arbuscular mycorrhizae @ 1 kg / sq. m. Seed treatment and seed rate: 
+  [P5] Pages: 164-165 | Score: 0.3718
+       First 120 chars: During hot days when soil is hard, bulbs are pulled out with a hand- hoe. Yield is 12-16 t/ha in 70 to 90 days. 18 t/ha
+
+
+================================================================================
+CASE T5: wheat fertilizer
+================================================================================
+Question: What fertilizer dose is recommended for wheat?
+Crop: wheat
+Refused: False
+Refusal Reason: None
+--------------------------------------------------------------------------------
+FULL ANSWER / MESSAGE:
+For wheat, the fertilizer recommendations are as follows:
+
+*   **Blanket recommendation:** If soil test results are unavailable, apply 80:40:40 NPK kg/ha [P1, P4].
+*   **Basal application:** Apply 37.5 kg ZnSO4 and 40 kg S basally for soils with Zn and S deficiencies [P1]. Apply half of the nitrogen (N) and the full dose of P2O5 and K2O basally before sowing [P1].
+*   **Top dressing:** Apply the remaining half of N at the crown root initiation stage (15-20 DAS) [P2, P3].
+*   **STCR-IPNS:** For specific yield targets, use the Soil Test Crop Response based integrated plant nutrition system. Recommendations include FYM @ 12.5 t/ha, Azospirillum @ 2 kg/ha, and PSB @ 2 kg/ha, along with specific NPK rates based on initial soil test values (SN, SP, SK) as provided in the ready reckoners [P1, P3].
+--------------------------------------------------------------------------------
+SOURCES (4 cited):
+  [P1] Pages: 135-136 | Score: 0.6045
+       First 120 chars: of seeds 24 hours before sowing 4. FORMING BEDS AND CHANNEL Form beds size on 10 m2 or 20 m2. The irrigation channels ar
+  [P2] Pages: 136 | Score: 0.4133
+       First 120 chars: 0.95 OP FK2O = 6.05T - 0.20SK - 0.83 OK Target : 3.5 – 4.0 t ha-1 Initial soil test values (kg ha-1) Yield target – 3.5
+  [P3] Pages: 136 | Score: 0.3923
+       First 120 chars: : 35-40 DAS IV= Flowering stage : 50-55 DAS V= Grain filling stage : 70-75 DAS Crown root initiation and flowering are t
+  [P4] Pages: 134-135 | Score: 0.3672
+       First 120 chars: 122 3. WHEAT (Triticum aestivum.) CROP IMPROVEMENT CLIMATE REQUIREMENT T_MaxoC T_MinoC Optimum oC Rainfall mm Altitude m
+
+
+================================================================================
+CASE T6: tomato storage (supplement or refused)
+================================================================================
+Question: How should tomato harvest be stored?
+Crop: tomato
+Refused: True
+Refusal Reason: no_storage_information
+--------------------------------------------------------------------------------
+FULL ANSWER / MESSAGE:
+The knowledge base has no verified storage guidance for tomato.
+--------------------------------------------------------------------------------
+SOURCES (5 cited):
+  [P1] Pages: 71-72 | Score: 0.4817
+       First 120 chars: Sow the treated seeds in protrays @ one seed per cell.  Cover the seeds with cocopeat and keep the trays one above the
+  [P2] Pages: 71 | Score: 0.4545
+       First 120 chars: 57 Part II Vegetables Chapter A 3. Fruit vegetables 1. Tomato (Solanum lycopersicum L.); Solanaceae Varieties PKM 1, CO
+  [P3] Pages: 76 | Score: 0.3820
+       First 120 chars: carbofuran 3 CG@ 40 kg /ha or dimethoate 30 EC @ 1 ml/l or malathion 50 EC @ 1.5 ml/ l or methyl demeton 25 EC @ 1.0 ml/
+  [P4] Pages: 74-75 | Score: 0.3793
+       First 120 chars: P / ha and fertigation of 200 kg each of N and K through straight fertilizers. Plant protection Fruit borer: Helicoverpa
+  [P5] Pages: 72-73 | Score: 0.3134
+       First 120 chars: interval of 1.5 m.  Place the drippers in lateral tubes at an interval of 60 cm and 50 cm spacing with 4 LPH and 3.5 LP
+
+
+================================================================================
+CASE T8: wheat disease (refusal or grounded answer acceptable)
+================================================================================
+Question: How to control diseases and pests in wheat?
+Crop: wheat
+Refused: False
+Refusal Reason: None
+--------------------------------------------------------------------------------
+FULL ANSWER / MESSAGE:
+To manage diseases in wheat, perform seed treatment 24 hours before sowing using any one of the following fungicides:
+
+*   Carbendazim @ 2 g/kg of seed [P1, P2]
+*   Thiram @ 2 g/kg of seed [P1, P2]
+*   Carboxin @ 2 g/kg of seed [P1]
+
+Additionally, selecting resistant varieties can help manage rust diseases. For example, COW(W) 1 is tolerant to stem and leaf rust, and COW 2 is resistant to rust [P2].
+--------------------------------------------------------------------------------
+SOURCES (4 cited):
+  [P1] Pages: 136 | Score: 0.4613
+       First 120 chars: 0.95 OP FK2O = 6.05T - 0.20SK - 0.83 OK Target : 3.5 – 4.0 t ha-1 Initial soil test values (kg ha-1) Yield target – 3.5
+  [P2] Pages: 134-135 | Score: 0.3616
+       First 120 chars: 122 3. WHEAT (Triticum aestivum.) CROP IMPROVEMENT CLIMATE REQUIREMENT T_MaxoC T_MinoC Optimum oC Rainfall mm Altitude m
+  [P3] Pages: 135-136 | Score: 0.3578
+       First 120 chars: of seeds 24 hours before sowing 4. FORMING BEDS AND CHANNEL Form beds size on 10 m2 or 20 m2. The irrigation channels ar
+  [P4] Pages: 136 | Score: 0.1432
+       First 120 chars: : 35-40 DAS IV= Flowering stage : 50-55 DAS V= Grain filling stage : 70-75 DAS Crown root initiation and flowering are t
+
+
+================================================================================
+CASE T11: rice: 'How to control brown plant hopper in rice?'
+================================================================================
+Question: How to control brown plant hopper in rice?
+Crop: rice
+Refused: True
+Refusal Reason: not_in_knowledge_base
+--------------------------------------------------------------------------------
+FULL ANSWER / MESSAGE:
+The knowledge base does not contain sufficient verified information to answer this question.
+--------------------------------------------------------------------------------
+SOURCES (5 cited):
+  [P1] Pages: 52-53 | Score: 0.6017
+       First 120 chars: 650 mm. 5.14.21. Surface drip fertigation: Under aerobic rice conditions, schedule surface drip irrigation (with the lat
+  [P2] Pages: 52 | Score: 0.5891
+       First 120 chars: 5.14.5. Nutrient may be split applied depending upon the growth. 5.14.6. LCC based N application is more suitable for th
+  [P3] Pages: 48-49 | Score: 0.5531
+       First 120 chars: (Power weeder) on 30 and 45 DAS, if sowing is done by using Happy seeder. 4.9. Water management The crop to be irrigated
+  [P4] Pages: 42 | Score: 0.5438
+       First 120 chars: ponded water till completion of flowering stage. • Placing of water pipe as safe alternate wetting and drying irrigation
+  [P5] Pages: 54-55 | Score: 0.5413
+       First 120 chars: ready-to-eat snack product is obtained by puffing milled parboiled rice. In the traditional process rice is gently heate
+

@@ -1,0 +1,62 @@
+{
+  "Tomato___Early_blight": [
+    "early blight",
+    "alternaria"
+  ],
+  "Tomato___Late_blight": [
+    "late blight",
+    "phytophthora infestans"
+  ],
+  "Tomato___Leaf_Mold": [
+    "leaf mold",
+    "leaf mould",
+    "cladosporium",
+    "fulvia"
+  ],
+  "Tomato___Septoria_leaf_spot": [
+    "septoria"
+  ],
+  "Tomato___Bacterial_spot": [
+    "bacterial spot",
+    "xanthomonas"
+  ],
+  "Tomato___Target_Spot": [
+    "target spot",
+    "corynespora"
+  ],
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": [
+    "leaf curl",
+    "yellow leaf curl",
+    "begomovirus"
+  ],
+  "Tomato___Tomato_mosaic_virus": [
+    "mosaic"
+  ],
+  "Tomato___Spider_mites Two-spotted_spider_mite": [
+    "spider mite",
+    "mite"
+  ],
+  "Potato___Early_blight": [
+    "early blight",
+    "alternaria"
+  ],
+  "Potato___Late_blight": [
+    "late blight",
+    "phytophthora"
+  ],
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": [
+    "gray leaf spot",
+    "grey leaf spot",
+    "cercospora"
+  ],
+  "Corn_(maize)___Common_rust_": [
+    "rust",
+    "puccinia"
+  ],
+  "Corn_(maize)___Northern_Leaf_Blight": [
+    "turcicum",
+    "northern leaf blight",
+    "exserohilum",
+    "leaf blight"
+  ]
+}

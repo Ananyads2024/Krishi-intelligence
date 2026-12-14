@@ -1,0 +1,53 @@
+================================================================================
+CASE T1: tomato seed (crop=tomato, en)
+Payload: {"question": "Which variety, season and seed rate are recommended?", "crop": "tomato", "language": "en"}
+Model Used: models/gemini-3.1-flash-lite
+Sources Count: 5
+--------------------------------------------------------------------------------
+FULL ANSWER:
+Recommended varieties, seasons, and seed rates for tomato are:
+
+**Varieties:**
+*   PKM 1, CO 3 (Marutham), and Paiyur 1 [P1].
+*   Hybrids: TNAU Tomato Hybrid CO 3, Arka Rakshak, and Arka Samrat [P1].
+
+**Season of sowing:**
+*   May - June and November - December [P1].
+
+**Seed rate:**
+*   Varieties: 300-350 g / ha [P1].
+*   Hybrids: 100-150 g / ha [P1].
+================================================================================
+
+================================================================================
+CASE T3: potato late blight (crop=potato)
+Payload: {"question": "How to control late blight in potato?", "crop": "potato", "language": "en"}
+Model Used: models/gemini-3.1-flash-lite
+Sources Count: 4
+--------------------------------------------------------------------------------
+FULL ANSWER:
+To control late blight in potato, follow these recommendations:
+
+*   Carefully select seed tubers [P2].
+*   Remove ground creepers that serve as a source of infection [P2].
+*   Grow late blight resistant varieties such as Kufri Jyothi, Kufri Malar, and Kufri Thangam [P1, P2].
+*   Spray mancozeb @ 2 g/l or chlorothalonil @ 2 g/l on 45, 60, and 75 days after planting [P1, P2].
+================================================================================
+
+================================================================================
+CASE T9: disease_class='Tomato___Late_blight', language ta
+Payload: {"question": "How to manage disease?", "disease_class": "Tomato___Late_blight", "language": "ta"}
+Model Used: models/gemini-3.1-flash-lite
+Sources Count: 5
+--------------------------------------------------------------------------------
+FULL ANSWER:
+தக்காளி பயிரில் 'Late blight' நோய் மேலாண்மை குறித்த தகவல்கள் வழங்கப்பட்ட ஆவணங்களில் இல்லை [P1, P2, P3, P4, P5].
+
+தக்காளி பயிரில் பிற நோய்களுக்கான மேலாண்மை முறைகள்:
+
+*   **Early blight:** நடவு செய்த 30 மற்றும் 50 நாட்களில் hexaconazole 5% SC (1ml/l) அல்லது propiconazole 25% EC (1 ml/l) தெளிக்கவும் [P5].
+*   **Leaf spot:** Zineb அல்லது mancozeb (2 g/l) தெளிக்கவும் [P5].
+*   **Damping off (நாற்றங்கால்):** விதைகளை Trichoderma asperellum (4 g/kg) அல்லது Pseudomonas fluorescens (10 g/kg) கொண்டு விதை நேர்த்தி செய்யவும். Copper oxychloride (2.5 g/l) கொண்டு மண்ணில் ஊற்றவும் [P5].
+*   **Fusarial wilt மற்றும் வேர் முடிச்சு நூற்புழு:** மண் சூரிய வெப்பப்படுத்துதல் (Soil solarization) மற்றும் Pseudomonas fluorescens கொண்டு விதை மற்றும் மண் நேர்த்தி செய்யவும் [P5].
+================================================================================
+
